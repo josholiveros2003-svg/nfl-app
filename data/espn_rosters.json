@@ -1236,6 +1236,9 @@
 "4034790": [
 "TB"
 ],
+"4034862": [
+"LA"
+],
 "4034948": [
 "CAR"
 ],
@@ -3773,6 +3776,9 @@
 ],
 "4431325": [
 "CLE"
+],
+"4431342": [
+"LA"
 ],
 "4431346": [
 "GB"
@@ -11670,11 +11676,11 @@
 "birth": "1997-07-03",
 "college": "William & Mary",
 "first": "Bill",
-"group": "offense",
+"group": "injuredReserveOrOut",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3912189.png",
 "height": 75.0,
 "injuries": [
-"Out"
+"Injured Reserve"
 ],
 "jersey": "66",
 "last": "Murray",
@@ -13600,11 +13606,11 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4034862.png",
 "height": 76.0,
 "injuries": [],
-"jersey": "89",
+"jersey": null,
 "last": "Stoll",
 "name": "Jack Stoll",
 "pos": "TE",
-"team": "SF",
+"team": "LA",
 "weight": 245.0,
 "years": 6
 },
@@ -25234,6 +25240,22 @@
 "weight": 155.0,
 "years": 5
 },
+"4374196": {
+"birth": "2000-01-28",
+"college": "Utah State",
+"first": "Wyatt",
+"group": "practiceSquad",
+"headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4374196.png",
+"height": 77.0,
+"injuries": [],
+"jersey": "60",
+"last": "Bowles",
+"name": "Wyatt Bowles",
+"pos": "G",
+"team": "LA",
+"weight": 312.0,
+"years": 1
+},
 "4374269": {
 "birth": "1997-02-28",
 "college": "Florida International",
@@ -26554,11 +26576,11 @@
 "birth": "2001-02-03",
 "college": "Clemson",
 "first": "Davis",
-"group": "offense",
+"group": "injuredReserveOrOut",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4426553.png",
 "height": 78.0,
 "injuries": [
-"Out"
+"Injured Reserve"
 ],
 "jersey": "87",
 "last": "Allen",
@@ -31192,7 +31214,7 @@
 "birth": "2002-02-02",
 "college": "Oklahoma State",
 "first": "Brennan",
-"group": "practiceSquad",
+"group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4431342.png",
 "height": 68.0,
 "injuries": [],
