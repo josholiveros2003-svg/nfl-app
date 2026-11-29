@@ -7676,7 +7676,9 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2971282.png",
 "height": 79.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "99",
 "last": "Buckner",
 "name": "DeForest Buckner",
@@ -11480,7 +11482,9 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3859006.png",
 "height": 74.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "56",
 "last": "Harrison Jr.",
 "name": "Ronnie Harrison Jr.",
@@ -12072,7 +12076,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3915511.png",
 "height": 76.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "9",
 "last": "Burrow",
 "name": "Joe Burrow",
@@ -18164,7 +18170,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4242227.png",
 "height": 75.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "69",
 "last": "Ingram",
 "name": "Ed Ingram",
@@ -20546,7 +20554,9 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4259804.png",
 "height": 73.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "40",
 "last": "Gay Jr.",
 "name": "Willie Gay Jr.",
@@ -21003,7 +21013,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4360287.png",
 "height": 71.0,
 "injuries": [
-"Questionable"
+"Doubtful"
 ],
 "jersey": "32",
 "last": "Turner-Yell",
@@ -23126,7 +23136,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4362477.png",
 "height": 68.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "12",
 "last": "Davis",
 "name": "Derius Davis",
@@ -26882,7 +26894,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4426948.png",
 "height": 74.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "11",
 "last": "McCaffrey",
 "name": "Luke McCaffrey",
@@ -28876,7 +28890,9 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429071.png",
 "height": 74.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "0",
 "last": "Simon",
 "name": "Cody Simon",
@@ -29294,7 +29310,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429211.png",
 "height": 76.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "75",
 "last": "Bradford",
 "name": "Anthony Bradford",
@@ -30136,7 +30154,9 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4430261.png",
 "height": 74.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "27",
 "last": "Nubin",
 "name": "Tyler Nubin",
@@ -34341,7 +34361,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4569603.png",
 "height": 68.0,
 "injuries": [
-"Out"
+"Questionable"
 ],
 "jersey": "6",
 "last": "Washington",
@@ -37552,7 +37572,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4682789.png",
 "height": 79.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "65",
 "last": "Taylor",
 "name": "Logan Taylor",
@@ -38432,7 +38454,9 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685248.png",
 "height": 75.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "31",
 "last": "Bailey",
 "name": "David Bailey",
