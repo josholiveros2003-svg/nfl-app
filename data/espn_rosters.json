@@ -3093,9 +3093,6 @@
 "4426358": [
 "CHI"
 ],
-"4426368": [
-"PIT"
-],
 "4426374": [
 "CHI"
 ],
@@ -3398,9 +3395,6 @@
 ],
 "4428872": [
 "ATL"
-],
-"4428909": [
-"PIT"
 ],
 "4428914": [
 "DAL"
@@ -5951,9 +5945,6 @@
 ],
 "5085407": [
 "NE"
-],
-"5085625": [
-"DEN"
 ],
 "5085888": [
 "CLE"
@@ -10856,6 +10847,22 @@
 "team": "DEN",
 "weight": 216.0,
 "years": 9
+},
+"3128444": {
+"birth": "1996-03-22",
+"college": "UCF",
+"first": "Matthew",
+"group": "specialTeam",
+"headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3128444.png",
+"height": 71.0,
+"injuries": [],
+"jersey": null,
+"last": "Wright",
+"name": "Matthew Wright",
+"pos": "PK",
+"team": "TEN",
+"weight": 174.0,
+"years": 4
 },
 "3129116": {
 "birth": "1996-09-01",
@@ -31265,7 +31272,7 @@
 "birth": "2002-12-09",
 "college": "Alabama",
 "first": "Tim",
-"group": "defense",
+"group": "injuredReserveOrOut",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4431414.png",
 "height": 74.0,
 "injuries": [
@@ -33994,6 +34001,22 @@
 "team": "BUF",
 "weight": 185.0,
 "years": 2
+},
+"4569001": {
+"birth": "2001-08-16",
+"college": "Virginia",
+"first": "Cameron",
+"group": "practiceSquad",
+"headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4569001.png",
+"height": 70.0,
+"injuries": [],
+"jersey": null,
+"last": "Ross",
+"name": "Cameron Ross",
+"pos": "WR",
+"team": "KC",
+"weight": 186.0,
+"years": 0
 },
 "4569016": {
 "birth": "2000-10-01",
@@ -42833,7 +42856,7 @@
 "birth": "2004-03-11",
 "college": "Notre Dame",
 "first": "Benjamin",
-"group": "defense",
+"group": "injuredReserveOrOut",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4816107.png",
 "height": 72.0,
 "injuries": [
@@ -44029,7 +44052,7 @@
 "birth": "2003-01-23",
 "college": "Oregon",
 "first": "Jackson",
-"group": "offense",
+"group": "injuredReserveOrOut",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4875295.png",
 "height": 75.0,
 "injuries": [
