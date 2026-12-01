@@ -297,9 +297,6 @@
 "2973637": [
 "ATL"
 ],
-"2974348": [
-"NYG"
-],
 "2975417": [
 "NYG"
 ],
@@ -1977,9 +1974,6 @@
 "4242442": [
 "DAL"
 ],
-"4242457": [
-"MIA"
-],
 "4242459": [
 "KC"
 ],
@@ -2210,9 +2204,6 @@
 ],
 "4258206": [
 "GB"
-],
-"4258237": [
-"NYG"
 ],
 "4258595": [
 "CHI"
@@ -2793,9 +2784,6 @@
 "4367828": [
 "TEN"
 ],
-"4367995": [
-"MIN"
-],
 "4368003": [
 "CIN"
 ],
@@ -2909,9 +2897,6 @@
 ],
 "4373280": [
 "KC"
-],
-"4373320": [
-"TEN"
 ],
 "4373423": [
 "GB"
@@ -3251,9 +3236,6 @@
 ],
 "4427677": [
 "TB"
-],
-"4427695": [
-"LAC"
 ],
 "4427716": [
 "CIN"
@@ -4104,9 +4086,6 @@
 "4567156": [
 "WAS"
 ],
-"4567171": [
-"NE"
-],
 "4567175": [
 "LA"
 ],
@@ -4337,9 +4316,6 @@
 ],
 "4573699": [
 "BUF"
-],
-"4574008": [
-"MIN"
 ],
 "4574105": [
 "LAC"
@@ -10801,22 +10777,6 @@
 "weight": 216.0,
 "years": 9
 },
-"3128444": {
-"birth": "1996-03-22",
-"college": "UCF",
-"first": "Matthew",
-"group": "specialTeam",
-"headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3128444.png",
-"height": 71.0,
-"injuries": [],
-"jersey": null,
-"last": "Wright",
-"name": "Matthew Wright",
-"pos": "PK",
-"team": "TEN",
-"weight": 174.0,
-"years": 4
-},
 "3129116": {
 "birth": "1996-09-01",
 "college": "Army",
@@ -11494,22 +11454,6 @@
 "team": "PIT",
 "weight": 206.0,
 "years": 8
-},
-"3886598": {
-"birth": "1997-07-10",
-"college": "Tennessee",
-"first": "Jauan",
-"group": "offense",
-"headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3886598.png",
-"height": 75.0,
-"injuries": [],
-"jersey": "14",
-"last": "Jennings",
-"name": "Jauan Jennings",
-"pos": "WR",
-"team": "MIN",
-"weight": 212.0,
-"years": 6
 },
 "3886601": {
 "birth": "1995-10-20",
@@ -13967,7 +13911,7 @@
 "birth": "1998-02-17",
 "college": "LSU",
 "first": "Devin",
-"group": "injuredReserveOrOut",
+"group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4035434.png",
 "height": 72.0,
 "injuries": [
@@ -15786,6 +15730,22 @@
 "team": "LV",
 "weight": 220.0,
 "years": 7
+},
+"4043625": {
+"birth": "1998-07-17",
+"college": "Marshall",
+"first": "Nazeeh",
+"group": "practiceSquad",
+"headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4043625.png",
+"height": 70.0,
+"injuries": [],
+"jersey": "36",
+"last": "Johnson",
+"name": "Nazeeh Johnson",
+"pos": "S",
+"team": "TEN",
+"weight": 199.0,
+"years": 5
 },
 "4044133": {
 "birth": "1996-02-02",
@@ -17957,6 +17917,22 @@
 "weight": 230.0,
 "years": 5
 },
+"4241983": {
+"birth": "1998-11-28",
+"college": "Michigan State",
+"first": "Cody",
+"group": "offense",
+"headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4241983.png",
+"height": 75.0,
+"injuries": [],
+"jersey": null,
+"last": "White",
+"name": "Cody White",
+"pos": "WR",
+"team": "MIN",
+"weight": 227.0,
+"years": null
+},
 "4241985": {
 "birth": "1998-12-17",
 "college": "Ohio State",
@@ -18522,6 +18498,22 @@
 "team": "DET",
 "weight": 240.0,
 "years": 6
+},
+"4242540": {
+"birth": "1998-10-21",
+"college": "Oregon State",
+"first": "Isaiah",
+"group": "practiceSquad",
+"headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4242540.png",
+"height": 75.0,
+"injuries": [],
+"jersey": null,
+"last": "Hodgins",
+"name": "Isaiah Hodgins",
+"pos": "WR",
+"team": "PIT",
+"weight": 200.0,
+"years": 5
 },
 "4242546": {
 "birth": "1998-10-21",
@@ -20815,6 +20807,22 @@
 "weight": 248.0,
 "years": 4
 },
+"4360175": {
+"birth": "1999-03-23",
+"college": "Houston",
+"first": "Clayton",
+"group": "practiceSquad",
+"headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4360175.png",
+"height": 75.0,
+"injuries": [],
+"jersey": null,
+"last": "Tune",
+"name": "Clayton Tune",
+"pos": "QB",
+"team": "BUF",
+"weight": 220.0,
+"years": null
+},
 "4360189": {
 "birth": "2000-04-22",
 "college": "Houston",
@@ -20883,7 +20891,7 @@
 "birth": "2000-02-19",
 "college": "Florida",
 "first": "Dameon",
-"group": "offense",
+"group": "practiceSquad",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4360238.png",
 "height": 70.0,
 "injuries": [],
@@ -20891,7 +20899,7 @@
 "last": "Pierce",
 "name": "Dameon Pierce",
 "pos": "RB",
-"team": "PHI",
+"team": "CHI",
 "weight": 218.0,
 "years": 5
 },
@@ -24314,7 +24322,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4371733.png",
 "height": 69.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "1",
 "last": "Gainwell",
 "name": "Kenny Gainwell",
@@ -26716,6 +26726,22 @@
 "team": "PIT",
 "weight": 309.0,
 "years": 4
+},
+"4426698": {
+"birth": "2001-02-19",
+"college": "Florida State",
+"first": "Tatum",
+"group": "defense",
+"headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4426698.png",
+"height": 73.0,
+"injuries": [],
+"jersey": null,
+"last": "Bethune",
+"name": "Tatum Bethune",
+"pos": "LB",
+"team": "TEN",
+"weight": 230.0,
+"years": null
 },
 "4426752": {
 "birth": "1999-05-07",
@@ -30453,6 +30479,22 @@
 "weight": 215.0,
 "years": 4
 },
+"4430814": {
+"birth": "2002-01-17",
+"college": "Texas",
+"first": "Jake",
+"group": "practiceSquad",
+"headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4430814.png",
+"height": 75.0,
+"injuries": [],
+"jersey": "75",
+"last": "Majors",
+"name": "Jake Majors",
+"pos": "C",
+"team": "PHI",
+"weight": 306.0,
+"years": 1
+},
 "4430815": {
 "birth": "2001-10-23",
 "college": "Georgia",
@@ -33337,6 +33379,22 @@
 "weight": 340.0,
 "years": 5
 },
+"4567135": {
+"birth": "2000-12-21",
+"college": "UCF",
+"first": "Amari",
+"group": "practiceSquad",
+"headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4567135.png",
+"height": 78.0,
+"injuries": [],
+"jersey": null,
+"last": "Kight",
+"name": "Amari Kight",
+"pos": "OT",
+"team": "LV",
+"weight": 299.0,
+"years": null
+},
 "4567138": {
 "birth": "2001-04-09",
 "college": "Alabama",
@@ -33512,22 +33570,6 @@
 "team": "LAC",
 "weight": 202.0,
 "years": 5
-},
-"4567403": {
-"birth": "2001-05-18",
-"college": "Utah",
-"first": "Mohamoud",
-"group": "defense",
-"headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4567403.png",
-"height": 76.0,
-"injuries": [],
-"jersey": "44",
-"last": "Diabate",
-"name": "Mohamoud Diabate",
-"pos": "LB",
-"team": "TEN",
-"weight": 225.0,
-"years": 4
 },
 "4567406": {
 "birth": "2001-04-26",
@@ -42552,6 +42594,22 @@
 "team": "CIN",
 "weight": 203.0,
 "years": 0
+},
+"4722893": {
+"birth": "2000-09-13",
+"college": "Youngstown State",
+"first": "Jaleel",
+"group": "offense",
+"headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4722893.png",
+"height": 67.0,
+"injuries": [],
+"jersey": null,
+"last": "McLaughlin",
+"name": "Jaleel McLaughlin",
+"pos": "RB",
+"team": "LAC",
+"weight": 187.0,
+"years": null
 },
 "4722908": {
 "birth": "1998-07-28",
