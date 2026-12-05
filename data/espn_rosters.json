@@ -1629,6 +1629,9 @@
 "4051001": [
 "LAC"
 ],
+"4051069": [
+"HOU"
+],
 "4058825": [
 "IND"
 ],
@@ -1967,6 +1970,9 @@
 ],
 "4242442": [
 "DAL"
+],
+"4242457": [
+"MIA"
 ],
 "4242459": [
 "KC"
@@ -2544,6 +2550,9 @@
 "4361691": [
 "DEN"
 ],
+"4361707": [
+"HOU"
+],
 "4361727": [
 "TB"
 ],
@@ -2784,6 +2793,9 @@
 "4368033": [
 "DEN"
 ],
+"4368056": [
+"MIA"
+],
 "4368113": [
 "NE"
 ],
@@ -2858,9 +2870,6 @@
 ],
 "4372459": [
 "DET"
-],
-"4372463": [
-"CLE"
 ],
 "4372505": [
 "TB"
@@ -3041,6 +3050,9 @@
 ],
 "4426340": [
 "LV"
+],
+"4426347": [
+"GB"
 ],
 "4426348": [
 "WAS"
@@ -4332,6 +4344,9 @@
 "4575517": [
 "BAL"
 ],
+"4575558": [
+"HOU"
+],
 "4575665": [
 "SF"
 ],
@@ -4839,6 +4854,9 @@
 "4685530": [
 "BAL"
 ],
+"4685540": [
+"CLE"
+],
 "4685549": [
 "TB"
 ],
@@ -5241,6 +5259,9 @@
 "4708238": [
 "IND"
 ],
+"4708486": [
+"CLE"
+],
 "4708490": [
 "KC"
 ],
@@ -5564,6 +5585,9 @@
 ],
 "4875592": [
 "CAR"
+],
+"4876006": [
+"CLE"
 ],
 "4876013": [
 "MIA"
@@ -17586,7 +17610,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4241250.png",
 "height": 73.0,
 "injuries": [
-"Out"
+"Injured Reserve"
 ],
 "jersey": "33",
 "last": "Hummel",
@@ -24798,22 +24822,6 @@
 "weight": 206.0,
 "years": 4
 },
-"4372463": {
-"birth": "2000-06-14",
-"college": "James Madison",
-"first": "Jamree",
-"group": "defense",
-"headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4372463.png",
-"height": 75.0,
-"injuries": [],
-"jersey": null,
-"last": "Kromah",
-"name": "Jamree Kromah",
-"pos": "DE",
-"team": "CLE",
-"weight": 268.0,
-"years": 1
-},
 "4372505": {
 "birth": "2000-06-15",
 "college": "Purdue",
@@ -26124,7 +26132,7 @@
 "birth": "2001-06-16",
 "college": "Michigan",
 "first": "Mazi",
-"group": "practiceSquad",
+"group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4426347.png",
 "height": 75.0,
 "injuries": [],
@@ -39260,7 +39268,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685512.png",
 "height": 71.0,
 "injuries": [
-"Questionable"
+"Out"
 ],
 "jersey": "8",
 "last": "Price",
@@ -42344,7 +42352,7 @@
 "birth": "2002-09-12",
 "college": "Colorado",
 "first": "Jimmy",
-"group": "practiceSquad",
+"group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4708486.png",
 "height": 68.0,
 "injuries": [],
@@ -46631,9 +46639,7 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5083076.png",
 "height": 76.0,
-"injuries": [
-"Questionable"
-],
+"injuries": [],
 "jersey": "44",
 "last": "Fannin Jr.",
 "name": "Harold Fannin Jr.",
