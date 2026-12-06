@@ -21280,7 +21280,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4360423.png",
 "height": 75.0,
 "injuries": [
-"Out"
+"Questionable"
 ],
 "jersey": "9",
 "last": "Penix Jr.",
@@ -26168,7 +26168,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4426348.png",
 "height": 76.0,
 "injuries": [
-"Out"
+"Questionable"
 ],
 "jersey": "5",
 "last": "Daniels",
@@ -31389,9 +31389,7 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4431321.png",
 "height": 71.0,
-"injuries": [
-"Questionable"
-],
+"injuries": [],
 "jersey": "22",
 "last": "Phillips",
 "name": "Dru Phillips",
@@ -32179,7 +32177,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4431611.png",
 "height": 73.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "18",
 "last": "Williams",
 "name": "Caleb Williams",
@@ -32839,7 +32839,9 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4432777.png",
 "height": 72.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "54",
 "last": "Trotter Jr.",
 "name": "Jeremiah Trotter Jr.",
@@ -39841,7 +39843,9 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4686308.png",
 "height": 73.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "90",
 "last": "West",
 "name": "C.J. West",
@@ -41728,7 +41732,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4696211.png",
 "height": 70.0,
 "injuries": [
-"Questionable"
+"Out"
 ],
 "jersey": "6",
 "last": "Mustapha",
@@ -42051,7 +42055,9 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4698598.png",
 "height": 70.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "35",
 "last": "Pride Jr.",
 "name": "Toriano Pride Jr.",
@@ -44566,7 +44572,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4876017.png",
 "height": 75.0,
 "injuries": [
-"Questionable"
+"Out"
 ],
 "jersey": "49",
 "last": "Schwesinger",
@@ -45974,7 +45980,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4921249.png",
 "height": 72.0,
 "injuries": [
-"Questionable"
+"Out"
 ],
 "jersey": "12",
 "last": "Hood",
