@@ -17365,22 +17365,6 @@
 "weight": 195.0,
 "years": 5
 },
-"4240826": {
-"birth": "1998-02-02",
-"college": "Virginia",
-"first": "Elliott",
-"group": "practiceSquad",
-"headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4240826.png",
-"height": 77.0,
-"injuries": [],
-"jersey": "41",
-"last": "Brown",
-"name": "Elliott Brown",
-"pos": "LB",
-"team": "ARI",
-"weight": 245.0,
-"years": 1
-},
 "4240849": {
 "birth": "1998-03-27",
 "college": "Virginia",
@@ -19461,7 +19445,7 @@
 "birth": "1999-04-24",
 "college": "Kansas State",
 "first": "Josh",
-"group": "injuredReserveOrOut",
+"group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4248533.png",
 "height": 72.0,
 "injuries": [],
@@ -23982,7 +23966,9 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4367210.png",
 "height": 76.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "91",
 "last": "Ogbonnia",
 "name": "Otito Ogbonnia",
@@ -25226,22 +25212,6 @@
 "team": "NYG",
 "weight": 193.0,
 "years": 1
-},
-"4374033": {
-"birth": "2000-04-15",
-"college": "Oregon State",
-"first": "Jermar",
-"group": "practiceSquad",
-"headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4374033.png",
-"height": 70.0,
-"injuries": [],
-"jersey": null,
-"last": "Jefferson",
-"name": "Jermar Jefferson",
-"pos": "RB",
-"team": "ARI",
-"weight": 215.0,
-"years": 2
 },
 "4374037": {
 "birth": "2000-10-10",
@@ -38589,22 +38559,6 @@
 "weight": 210.0,
 "years": 2
 },
-"4685279": {
-"birth": "2004-01-08",
-"college": "Texas",
-"first": "Jaydon",
-"group": "practiceSquad",
-"headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685279.png",
-"height": 69.0,
-"injuries": [],
-"jersey": "30",
-"last": "Blue",
-"name": "Jaydon Blue",
-"pos": "RB",
-"team": "PHI",
-"weight": 198.0,
-"years": 2
-},
 "4685287": {
 "birth": "2004-02-24",
 "college": "Alabama",
@@ -39818,6 +39772,22 @@
 "team": "DEN",
 "weight": 335.0,
 "years": 0
+},
+"4686447": {
+"birth": "2002-02-13",
+"college": "Iowa State",
+"first": "J.R.",
+"group": "practiceSquad",
+"headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4686447.png",
+"height": 73.0,
+"injuries": [],
+"jersey": null,
+"last": "Singleton",
+"name": "J.R. Singleton",
+"pos": "DT",
+"team": "KC",
+"weight": 299.0,
+"years": 1
 },
 "4686468": {
 "birth": "2001-10-23",
