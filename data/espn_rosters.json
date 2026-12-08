@@ -1737,6 +1737,9 @@
 "4240542": [
 "SF"
 ],
+"4240545": [
+"LA"
+],
 "4240551": [
 "DEN"
 ],
@@ -5252,6 +5255,9 @@
 ],
 "4708238": [
 "IND"
+],
+"4708486": [
+"CLE"
 ],
 "4708490": [
 "KC"
@@ -10903,7 +10909,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3133487.png",
 "height": 76.0,
 "injuries": [
-"Questionable"
+"Out"
 ],
 "jersey": "43",
 "last": "Van Ginkel",
@@ -13408,9 +13414,7 @@
 "group": "injuredReserveOrOut",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4002046.png",
 "height": 75.0,
-"injuries": [
-"Injured Reserve"
-],
+"injuries": [],
 "jersey": "93",
 "last": "Onyemata",
 "name": "David Onyemata",
