@@ -7133,7 +7133,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2573079.png",
 "height": 77.0,
-"injuries": [],
+"injuries": [
+"Out"
+],
 "jersey": "11",
 "last": "Wentz",
 "name": "Carson Wentz",
@@ -9145,9 +9147,7 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3052180.png",
 "height": 77.0,
-"injuries": [
-"Questionable"
-],
+"injuries": [],
 "jersey": "65",
 "last": "Shelton",
 "name": "Coleman Shelton",
@@ -9561,7 +9561,9 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3115312.png",
 "height": 75.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "90",
 "last": "Reed",
 "name": "Jarran Reed",
@@ -9660,7 +9662,7 @@
 "birth": "1994-05-11",
 "college": "Illinois",
 "first": "Jihad",
-"group": "practiceSquad",
+"group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3115914.png",
 "height": 77.0,
 "injuries": [],
@@ -11447,9 +11449,7 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3728281.png",
 "height": 73.0,
-"injuries": [
-"Questionable"
-],
+"injuries": [],
 "jersey": "51",
 "last": "Cashman",
 "name": "Blake Cashman",
@@ -12463,7 +12463,9 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3916655.png",
 "height": 77.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "98",
 "last": "Crosby",
 "name": "Maxx Crosby",
@@ -13178,6 +13180,22 @@
 "pos": "TE",
 "team": "NO",
 "weight": 231.0,
+"years": 7
+},
+"3929785": {
+"birth": "1997-03-21",
+"college": "Indiana",
+"first": "Nick",
+"group": "practiceSquad",
+"headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3929785.png",
+"height": 74.0,
+"injuries": [],
+"jersey": "12",
+"last": "Westbrook-Ikhine",
+"name": "Nick Westbrook-Ikhine",
+"pos": "WR",
+"team": "IND",
+"weight": 211.0,
 "years": 7
 },
 "3929814": {
@@ -15329,22 +15347,6 @@
 "team": "BAL",
 "weight": 202.0,
 "years": 6
-},
-"4039057": {
-"birth": "1998-04-19",
-"college": "Texas",
-"first": "Lil'Jordan",
-"group": "offense",
-"headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4039057.png",
-"height": 76.0,
-"injuries": [],
-"jersey": "5",
-"last": "Humphrey",
-"name": "Lil'Jordan Humphrey",
-"pos": "WR",
-"team": "DEN",
-"weight": 225.0,
-"years": 7
 },
 "4039059": {
 "birth": "1998-04-02",
@@ -18015,7 +18017,9 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4241720.png",
 "height": 68.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "25",
 "last": "Jones",
 "name": "Marcus Jones",
@@ -18239,9 +18243,7 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4242154.png",
 "height": 74.0,
-"injuries": [
-"Questionable"
-],
+"injuries": [],
 "jersey": "3",
 "last": "Curl",
 "name": "Kam Curl",
@@ -21723,9 +21725,7 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4360797.png",
 "height": 69.0,
-"injuries": [
-"Questionable"
-],
+"injuries": [],
 "jersey": "8",
 "last": "Atwell",
 "name": "Tutu Atwell",
@@ -23959,9 +23959,7 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4364623.png",
 "height": 73.0,
-"injuries": [
-"Questionable"
-],
+"injuries": [],
 "jersey": "52",
 "last": "O'Connell",
 "name": "Patrick O'Connell",
@@ -25537,7 +25535,9 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4374269.png",
 "height": 74.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "93",
 "last": "Tart",
 "name": "Teair Tart",
@@ -26375,6 +26375,22 @@
 "team": "BAL",
 "weight": 253.0,
 "years": 3
+},
+"4426374": {
+"birth": "2000-05-26",
+"college": "Miami",
+"first": "Tyrique",
+"group": "defense",
+"headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4426374.png",
+"height": 72.0,
+"injuries": [],
+"jersey": null,
+"last": "Stevenson Sr.",
+"name": "Tyrique Stevenson Sr.",
+"pos": "CB",
+"team": "MIA",
+"weight": 212.0,
+"years": null
 },
 "4426376": {
 "birth": "2000-11-25",
@@ -28322,7 +28338,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4428550.png",
 "height": 73.0,
 "injuries": [
-"Doubtful"
+"Questionable"
 ],
 "jersey": "48",
 "last": "Speights",
@@ -30031,7 +30047,9 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429767.png",
 "height": 72.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "1",
 "last": "Forbes Jr.",
 "name": "Emmanuel Forbes Jr.",
@@ -30677,9 +30695,7 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4430539.png",
 "height": 76.0,
-"injuries": [
-"Questionable"
-],
+"injuries": [],
 "jersey": "85",
 "last": "Strange",
 "name": "Brenton Strange",
@@ -31079,7 +31095,9 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4430896.png",
 "height": 74.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "92",
 "last": "Pegues",
 "name": "JJ Pegues",
@@ -31829,9 +31847,7 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4431463.png",
 "height": 78.0,
-"injuries": [
-"Questionable"
-],
+"injuries": [],
 "jersey": "64",
 "last": "Milum",
 "name": "Wyatt Milum",
@@ -32007,7 +32023,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4431526.png",
 "height": 79.0,
-"injuries": [],
+"injuries": [
+"Out"
+],
 "jersey": "68",
 "last": "Crownover",
 "name": "Dametrious Crownover",
@@ -33339,7 +33357,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4565293.png",
 "height": 79.0,
-"injuries": [],
+"injuries": [
+"Out"
+],
 "jersey": "52",
 "last": "Bryant",
 "name": "Marcus Bryant",
@@ -33795,7 +33815,9 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4567171.png",
 "height": 75.0,
-"injuries": [],
+"injuries": [
+"Out"
+],
 "jersey": "95",
 "last": "Gregory",
 "name": "Eric Gregory",
@@ -35038,22 +35060,6 @@
 "weight": 190.0,
 "years": 6
 },
-"4570485": {
-"birth": "2000-03-13",
-"college": "Oregon State",
-"first": "Joshua",
-"group": "practiceSquad",
-"headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4570485.png",
-"height": 77.0,
-"injuries": [],
-"jersey": "66",
-"last": "Gray",
-"name": "Joshua Gray",
-"pos": "G",
-"team": "IND",
-"weight": 299.0,
-"years": 2
-},
 "4570546": {
 "birth": "1998-11-02",
 "college": "Southern Miss",
@@ -35479,7 +35485,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4573398.png",
 "height": 74.0,
-"injuries": [],
+"injuries": [
+"Out"
+],
 "jersey": "12",
 "last": "Brosmer",
 "name": "Max Brosmer",
@@ -37597,7 +37605,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4613202.png",
 "height": 71.0,
-"injuries": [],
+"injuries": [
+"Out"
+],
 "jersey": "18",
 "last": "Williams",
 "name": "Kyle Williams",
@@ -40651,7 +40661,9 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4688779.png",
 "height": 71.0,
-"injuries": [],
+"injuries": [
+"Out"
+],
 "jersey": "29",
 "last": "Canada",
 "name": "Channing Canada",
@@ -41770,6 +41782,22 @@
 "weight": 220.0,
 "years": 3
 },
+"4695607": {
+"birth": "2001-02-27",
+"college": "Utah",
+"first": "Junior",
+"group": "practiceSquad",
+"headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4695607.png",
+"height": 75.0,
+"injuries": [],
+"jersey": null,
+"last": "Tafuna",
+"name": "Junior Tafuna",
+"pos": "DT",
+"team": "MIA",
+"weight": 305.0,
+"years": 1
+},
 "4695609": {
 "birth": "2002-04-02",
 "college": "Utah",
@@ -42591,7 +42619,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4708049.png",
 "height": 77.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "86",
 "last": "Bartholomew",
 "name": "Gavin Bartholomew",
@@ -42907,7 +42937,9 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4710865.png",
 "height": 73.0,
-"injuries": [],
+"injuries": [
+"Out"
+],
 "jersey": "8",
 "last": "Thomas",
 "name": "Jakobe Thomas",
@@ -46241,7 +46273,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4921438.png",
 "height": 78.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "74",
 "last": "Lomu",
 "name": "Caleb Lomu",
@@ -48023,9 +48057,7 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5157289.png",
 "height": 72.0,
-"injuries": [
-"Questionable"
-],
+"injuries": [],
 "jersey": "28",
 "last": "McCoy",
 "name": "Jermod McCoy",
