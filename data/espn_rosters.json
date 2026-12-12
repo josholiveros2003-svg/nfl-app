@@ -1536,6 +1536,9 @@
 "4040761": [
 "NYG"
 ],
+"4040774": [
+"IND"
+],
 "4040805": [
 "ARI"
 ],
@@ -1751,9 +1754,6 @@
 ],
 "4240554": [
 "SF"
-],
-"4240585": [
-"PHI"
 ],
 "4240589": [
 "TB"
@@ -3582,6 +3582,9 @@
 "4429835": [
 "SEA"
 ],
+"4429939": [
+"HOU"
+],
 "4429946": [
 "CIN"
 ],
@@ -4340,6 +4343,9 @@
 ],
 "4575517": [
 "BAL"
+],
+"4575558": [
+"HOU"
 ],
 "4575665": [
 "SF"
@@ -6030,6 +6036,9 @@
 "5153072": [
 "IND"
 ],
+"5153650": [
+"IND"
+],
 "5155825": [
 "LV"
 ],
@@ -6059,6 +6068,9 @@
 ],
 "5209589": [
 "DET"
+],
+"5211114": [
+"BAL"
 ],
 "5216101": [
 "DEN"
@@ -7555,7 +7567,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2580216.png",
 "height": 68.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "86",
 "last": "Carter",
 "name": "DeAndre Carter",
@@ -40094,7 +40108,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4686468.png",
 "height": 72.0,
 "injuries": [
-"Questionable"
+"Out"
 ],
 "jersey": "20",
 "last": "McGowan",
