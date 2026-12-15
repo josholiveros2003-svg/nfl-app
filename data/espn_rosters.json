@@ -2196,6 +2196,9 @@
 "4258194": [
 "LV"
 ],
+"4258198": [
+"MIN"
+],
 "4258199": [
 "NO"
 ],
@@ -2940,9 +2943,6 @@
 "4374171": [
 "IND"
 ],
-"4374187": [
-"LV"
-],
 "4374269": [
 "LAC"
 ],
@@ -3156,9 +3156,6 @@
 "4426698": [
 "TEN"
 ],
-"4426817": [
-"NYJ"
-],
 "4426844": [
 "ARI"
 ],
@@ -3215,6 +3212,9 @@
 ],
 "4427325": [
 "SF"
+],
+"4427348": [
+"BUF"
 ],
 "4427356": [
 "GB"
@@ -3644,9 +3644,6 @@
 ],
 "4430656": [
 "MIN"
-],
-"4430681": [
-"MIA"
 ],
 "4430723": [
 "KC"
@@ -14005,7 +14002,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4035270.png",
 "height": 79.0,
 "injuries": [
-"Questionable"
+"Out"
 ],
 "jersey": "77",
 "last": "Cochran",
@@ -19459,7 +19456,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4247808.png",
 "height": 71.0,
 "injuries": [
-"Doubtful"
+"Out"
 ],
 "jersey": "39",
 "last": "Okada",
@@ -25881,7 +25878,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4401823.png",
 "height": 71.0,
 "injuries": [
-"Out"
+"Injured Reserve"
 ],
 "jersey": "23",
 "last": "Alford",
@@ -29735,7 +29732,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429636.png",
 "height": 79.0,
 "injuries": [
-"Questionable"
+"Out"
 ],
 "jersey": "76",
 "last": "Freeland",
@@ -35614,7 +35611,9 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4576129.png",
 "height": 73.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "35",
 "last": "McLeod",
 "name": "Jalen McLeod",
@@ -46185,7 +46184,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5076652.png",
 "height": 72.0,
 "injuries": [
-"Doubtful"
+"Out"
 ],
 "jersey": "2",
 "last": "Cisse",
