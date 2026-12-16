@@ -333,8 +333,8 @@
       "snaps": 0.21,
       "snaps_pg": 0.315,
       "snap_share": 0.3,
-      "penalties": 0.073,
-      "penalty_yds": 0.102
+      "penalties": 0.072,
+      "penalty_yds": 0.103
      }
     }
    }
@@ -379,8 +379,8 @@
      "learned": true,
      "weights": {
       "rec_ypg": 0.125,
-      "rec": 0.256,
-      "targets": 0.043,
+      "rec": 0.257,
+      "targets": 0.042,
       "catch_rate": 0.098,
       "ypr": 0.05,
       "rec_td": 0.105,
@@ -396,7 +396,7 @@
       "snaps_pg": 0.268,
       "snap_share": 0.355,
       "penalties": 0.057,
-      "penalty_yds": 0.154
+      "penalty_yds": 0.155
      }
     },
     "returns": {
@@ -416,7 +416,7 @@
    "topStats": [
     [
      "Receiving: Targets",
-     2.08
+     1.97
     ],
     [
      "Receiving: Receptions",
@@ -424,11 +424,11 @@
     ],
     [
      "Receiving: Receiving yards per game",
-     0.96
+     1.02
     ],
     [
      "Receiving: Receiving yards",
-     0.96
+     1.02
     ]
    ],
    "categories": {
@@ -437,7 +437,7 @@
      "learned": true,
      "weights": {
       "rec_ypg": 0.125,
-      "rec": 0.158,
+      "rec": 0.159,
       "targets": 0.172,
       "catch_rate": 0.113,
       "ypr": 0.05,
@@ -454,7 +454,7 @@
       "snaps_pg": 0.308,
       "snap_share": 0.3,
       "penalties": 0.05,
-      "penalty_yds": 0.139
+      "penalty_yds": 0.14
      }
     },
     "rushing": {
@@ -509,7 +509,7 @@
      "weights": {
       "rec_yds": 0.021,
       "rec_ypg": 0.146,
-      "rec": 0.138,
+      "rec": 0.139,
       "targets": 0.148,
       "catch_rate": 0.124,
       "ypr": 0.05,
@@ -523,7 +523,7 @@
      "learned": true,
      "weights": {
       "snaps": 0.207,
-      "snaps_pg": 0.314,
+      "snaps_pg": 0.313,
       "snap_share": 0.3,
       "penalties": 0.05,
       "penalty_yds": 0.13
@@ -609,7 +609,7 @@
    "topStats": [
     [
      "Playing Time: Snap share",
-     2.37
+     2.38
     ],
     [
      "Pass Rush: QB hits",
@@ -617,11 +617,11 @@
     ],
     [
      "Tackling: Solo tackles",
-     0.54
+     0.53
     ],
     [
      "Playing Time: Defensive snaps per game",
-     0.51
+     0.5
     ]
    ],
    "categories": {
@@ -640,7 +640,7 @@
      "weights": {
       "tackles": 0.159,
       "tackles_pg": 0.009,
-      "solo": 0.207,
+      "solo": 0.208,
       "tfl": 0.35,
       "ff": 0.196,
       "fr": 0.078
@@ -696,7 +696,7 @@
      "weights": {
       "tackles": 0.15,
       "solo": 0.276,
-      "tfl": 0.302,
+      "tfl": 0.303,
       "ff": 0.192,
       "fr": 0.079
      }
@@ -738,7 +738,7 @@
    "topStats": [
     [
      "Playing Time: Defensive snaps per game",
-     1.12
+     1.13
     ],
     [
      "Playing Time: Defensive snaps",
@@ -782,7 +782,7 @@
       "snaps_pg": 0.3,
       "snap_share": 0.3,
       "penalties": 0.074,
-      "penalty_yds": 0.129
+      "penalty_yds": 0.13
      }
     },
     "pass_rush": {
