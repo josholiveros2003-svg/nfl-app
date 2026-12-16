@@ -2457,6 +2457,9 @@
 "4361093": [
 "CHI"
 ],
+"4361112": [
+"MIN"
+],
 "4361178": [
 "BAL"
 ],
@@ -4052,6 +4055,9 @@
 ],
 "4566154": [
 "IND"
+],
+"4566158": [
+"NYG"
 ],
 "4566190": [
 "KC"
@@ -8340,7 +8346,9 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3040471.png",
 "height": 74.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "96",
 "last": "Collins",
 "name": "Maliek Collins",
@@ -9590,7 +9598,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3115485.png",
 "height": 77.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "74",
 "last": "Jenkins",
 "name": "Elgton Jenkins",
@@ -9704,9 +9714,7 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3116165.png",
 "height": 73.0,
-"injuries": [
-"Questionable"
-],
+"injuries": [],
 "jersey": "14",
 "last": "Godwin Jr.",
 "name": "Chris Godwin Jr.",
@@ -9964,7 +9972,9 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3116748.png",
 "height": 75.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "92",
 "last": "Hill",
 "name": "B.J. Hill",
@@ -10092,7 +10102,9 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3120464.png",
 "height": 76.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "91",
 "last": "Franklin-Myers",
 "name": "John Franklin-Myers",
@@ -10972,7 +10984,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3131498.png",
 "height": 77.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "71",
 "last": "Howard",
 "name": "Tytus Howard",
@@ -12250,7 +12264,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3916148.png",
 "height": 72.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "20",
 "last": "Pollard",
 "name": "Tony Pollard",
@@ -13798,7 +13814,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4034948.png",
 "height": 78.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "81",
 "last": "Franks",
 "name": "Feleipe Franks",
@@ -14154,7 +14172,9 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4035495.png",
 "height": 77.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "95",
 "last": "Brown",
 "name": "Derrick Brown",
@@ -14634,7 +14654,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4036133.png",
 "height": 77.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "87",
 "last": "Hockenson",
 "name": "T.J. Hockenson",
@@ -14913,7 +14935,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4037457.png",
 "height": 70.0,
 "injuries": [
-"Questionable"
+"Injured Reserve"
 ],
 "jersey": "21",
 "last": "Homer",
@@ -17192,7 +17214,9 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4240596.png",
 "height": 73.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "26",
 "last": "Henderson",
 "name": "C.J. Henderson",
@@ -21020,7 +21044,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4360248.png",
 "height": 78.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "8",
 "last": "Pitts Sr.",
 "name": "Kyle Pitts Sr.",
@@ -23440,7 +23466,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4362647.png",
 "height": 74.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "68",
 "last": "Lewis",
 "name": "Damien Lewis",
@@ -26567,7 +26595,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4426489.png",
 "height": 77.0,
 "injuries": [
-"Questionable"
+"Doubtful"
 ],
 "jersey": "60",
 "last": "Hudson",
@@ -27158,7 +27186,9 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4427090.png",
 "height": 75.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "54",
 "last": "Dorlus",
 "name": "Brandon Dorlus",
@@ -27305,7 +27335,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4427250.png",
 "height": 75.0,
 "injuries": [
-"Out"
+"Injured Reserve"
 ],
 "jersey": "1",
 "last": "Gardner",
@@ -28814,7 +28844,9 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429014.png",
 "height": 78.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "95",
 "last": "Dexter Sr.",
 "name": "Gervon Dexter Sr.",
@@ -32597,7 +32629,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4432699.png",
 "height": 78.0,
 "injuries": [
-"Out"
+"Injured Reserve"
 ],
 "jersey": "57",
 "last": "Fisher",
@@ -35147,7 +35179,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4572680.png",
 "height": 77.0,
 "injuries": [
-"Out"
+"Injured Reserve"
 ],
 "jersey": "85",
 "last": "Kraft",
@@ -35748,7 +35780,9 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4578085.png",
 "height": 76.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "8",
 "last": "Verse",
 "name": "Jared Verse",
@@ -36252,7 +36286,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4596448.png",
 "height": 70.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "7",
 "last": "Irving",
 "name": "Bucky Irving",
@@ -39512,9 +39548,7 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685590.png",
 "height": 78.0,
-"injuries": [
-"Questionable"
-],
+"injuries": [],
 "jersey": "73",
 "last": "Williams",
 "name": "Cameron Williams",
@@ -42761,7 +42795,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4711533.png",
 "height": 74.0,
 "injuries": [
-"Doubtful"
+"Questionable"
 ],
 "jersey": "0",
 "last": "Gordon II",
@@ -42958,7 +42992,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4722908.png",
 "height": 77.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "85",
 "last": "Ogletree",
 "name": "Drew Ogletree",

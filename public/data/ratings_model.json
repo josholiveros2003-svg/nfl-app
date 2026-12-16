@@ -640,7 +640,7 @@
      "weights": {
       "tackles": 0.159,
       "tackles_pg": 0.009,
-      "solo": 0.208,
+      "solo": 0.207,
       "tfl": 0.35,
       "ff": 0.196,
       "fr": 0.078
@@ -682,11 +682,11 @@
     ],
     [
      "Playing Time: Defensive snaps",
-     1.21
+     1.22
     ],
     [
      "Playing Time: Defensive snaps per game",
-     1.21
+     1.22
     ]
    ],
    "categories": {
@@ -768,7 +768,7 @@
      "learned": true,
      "weights": {
       "tackles": 0.15,
-      "solo": 0.264,
+      "solo": 0.265,
       "tfl": 0.272,
       "ff": 0.224,
       "fr": 0.09
