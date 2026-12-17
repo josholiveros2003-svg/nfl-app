@@ -1749,6 +1749,9 @@
 "4240545": [
 "LA"
 ],
+"4240548": [
+"NYG"
+],
 "4240551": [
 "DEN"
 ],
@@ -3384,6 +3387,9 @@
 "4428872": [
 "ATL"
 ],
+"4428909": [
+"PIT"
+],
 "4428914": [
 "DAL"
 ],
@@ -4067,6 +4073,9 @@
 ],
 "4566158": [
 "NYG"
+],
+"4566165": [
+"TB"
 ],
 "4566190": [
 "KC"
@@ -10053,7 +10062,9 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3117258.png",
 "height": 74.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "90",
 "last": "Thomas",
 "name": "Solomon Thomas",
@@ -12418,7 +12429,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3916577.png",
 "height": 69.0,
 "injuries": [
-"Doubtful"
+"Out"
 ],
 "jersey": "21",
 "last": "Lewis",
@@ -17061,9 +17072,7 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4240532.png",
 "height": 71.0,
-"injuries": [
-"Questionable"
-],
+"injuries": [],
 "jersey": "29",
 "last": "Adams",
 "name": "Tony Adams",
@@ -19619,7 +19628,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4248528.png",
 "height": 76.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "9",
 "last": "Watson",
 "name": "Christian Watson",
@@ -26624,7 +26635,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4426489.png",
 "height": 77.0,
 "injuries": [
-"Doubtful"
+"Out"
 ],
 "jersey": "60",
 "last": "Hudson",
@@ -29076,7 +29087,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429067.png",
 "height": 69.0,
 "injuries": [
-"Questionable"
+"Out"
 ],
 "jersey": "20",
 "last": "Phillips III",
@@ -29974,7 +29985,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429775.png",
 "height": 75.0,
 "injuries": [
-"Doubtful"
+"Questionable"
 ],
 "jersey": "54",
 "last": "Frazier",
@@ -32570,7 +32581,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4432595.png",
 "height": 80.0,
 "injuries": [
-"Questionable"
+"Out"
 ],
 "jersey": "75",
 "last": "Trapilo",
@@ -33781,9 +33792,7 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4567225.png",
 "height": 72.0,
-"injuries": [
-"Questionable"
-],
+"injuries": [],
 "jersey": "32",
 "last": "Simpson",
 "name": "Jaylin Simpson",
@@ -40526,7 +40535,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4688552.png",
 "height": 78.0,
 "injuries": [
-"Questionable"
+"Out"
 ],
 "jersey": "83",
 "last": "Latu",
