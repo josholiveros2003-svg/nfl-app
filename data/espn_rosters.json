@@ -6792,7 +6792,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/16731.png",
 "height": 70.0,
-"injuries": [],
+"injuries": [
+"Out"
+],
 "jersey": "84",
 "last": "Cooks",
 "name": "Brandin Cooks",
@@ -8945,12 +8947,12 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3051738.png",
 "height": 76.0,
 "injuries": [],
-"jersey": null,
+"jersey": "85",
 "last": "Valdes-Scantling",
 "name": "Marquez Valdes-Scantling",
 "pos": "WR",
 "team": "DAL",
-"weight": 206.0,
+"weight": 212.0,
 "years": 9
 },
 "3051746": {
@@ -10742,9 +10744,7 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3126486.png",
 "height": 72.0,
-"injuries": [
-"Questionable"
-],
+"injuries": [],
 "jersey": "19",
 "last": "Samuel Sr.",
 "name": "Deebo Samuel Sr.",
@@ -11338,9 +11338,7 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3691739.png",
 "height": 74.0,
-"injuries": [
-"Questionable"
-],
+"injuries": [],
 "jersey": "3",
 "last": "James Jr.",
 "name": "Derwin James Jr.",
@@ -11454,7 +11452,9 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3843769.png",
 "height": 70.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "26",
 "last": "Jackson",
 "name": "Donte Jackson",
@@ -11634,7 +11634,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3886812.png",
 "height": 74.0,
-"injuries": [],
+"injuries": [
+"Out"
+],
 "jersey": "6",
 "last": "Browning",
 "name": "Jake Browning",
@@ -12472,9 +12474,7 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3916903.png",
 "height": 72.0,
-"injuries": [
-"Questionable"
-],
+"injuries": [],
 "jersey": "57",
 "last": "Greenlaw",
 "name": "Dre Greenlaw",
@@ -14002,8 +14002,8 @@
 "name": "Tyrel Dodson",
 "pos": "LB",
 "team": "CAR",
-"weight": 237.0,
-"years": null
+"weight": 242.0,
+"years": 7
 },
 "4035239": {
 "birth": "1997-11-24",
@@ -15304,7 +15304,9 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4039029.png",
 "height": 76.0,
-"injuries": [],
+"injuries": [
+"Out"
+],
 "jersey": "47",
 "last": "Kareem",
 "name": "Khalid Kareem",
@@ -15417,7 +15419,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4039164.png",
 "height": 74.0,
 "injuries": [],
-"jersey": null,
+"jersey": "96",
 "last": "Adams",
 "name": "Myles Adams",
 "pos": "DE",
@@ -18115,13 +18117,13 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4241983.png",
 "height": 75.0,
 "injuries": [],
-"jersey": null,
+"jersey": "14",
 "last": "White",
 "name": "Cody White",
 "pos": "WR",
 "team": "MIN",
-"weight": 227.0,
-"years": null
+"weight": 215.0,
+"years": 5
 },
 "4241985": {
 "birth": "1998-12-17",
@@ -20133,7 +20135,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4257580.png",
 "height": 71.0,
 "injuries": [],
-"jersey": null,
+"jersey": "21",
 "last": "Braswell",
 "name": "Christian Braswell",
 "pos": "CB",
@@ -20213,7 +20215,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4258198.png",
 "height": 72.0,
 "injuries": [],
-"jersey": "52",
+"jersey": "56",
 "last": "Ross",
 "name": "Josh Ross",
 "pos": "LB",
@@ -20801,7 +20803,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4261606.png",
 "height": 72.0,
 "injuries": [],
-"jersey": "41",
+"jersey": "35",
 "last": "Hall",
 "name": "Darren Hall",
 "pos": "S",
@@ -20939,7 +20941,7 @@
 "pos": "S",
 "team": "NYG",
 "weight": 212.0,
-"years": null
+"years": 9
 },
 "4360063": {
 "birth": "1997-03-07",
@@ -21553,7 +21555,7 @@
 "pos": "CB",
 "team": "CLE",
 "weight": 178.0,
-"years": null
+"years": 4
 },
 "4360689": {
 "birth": "1999-09-28",
@@ -27023,7 +27025,7 @@
 "pos": "LB",
 "team": "TEN",
 "weight": 230.0,
-"years": null
+"years": 3
 },
 "4426752": {
 "birth": "1999-05-07",
@@ -27609,7 +27611,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4427479.png",
 "height": 72.0,
 "injuries": [],
-"jersey": null,
+"jersey": "45",
 "last": "Hill",
 "name": "Jamal Hill",
 "pos": "LB",
@@ -27704,7 +27706,9 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4427695.png",
 "height": 72.0,
-"injuries": [],
+"injuries": [
+"Out"
+],
 "jersey": "38",
 "last": "Kelly",
 "name": "Kyu Blu Kelly",
@@ -28202,9 +28206,9 @@
 "jersey": "72",
 "last": "Rouse",
 "name": "Walter Rouse",
-"pos": "OL",
+"pos": "OT",
 "team": "NE",
-"weight": 330.0,
+"weight": 314.0,
 "years": 3
 },
 "4428396": {
@@ -28297,7 +28301,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4428512.png",
 "height": 74.0,
 "injuries": [],
-"jersey": null,
+"jersey": "15",
 "last": "Slovis",
 "name": "Kedon Slovis",
 "pos": "QB",
@@ -28996,7 +29000,9 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429018.png",
 "height": 72.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "27",
 "last": "Mickens",
 "name": "RJ Mickens",
@@ -29958,7 +29964,7 @@
 "jersey": "76",
 "last": "Freeland",
 "name": "Blake Freeland",
-"pos": "OL",
+"pos": "OT",
 "team": "NYJ",
 "weight": 302.0,
 "years": 4
@@ -30620,7 +30626,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4430431.png",
 "height": 76.0,
-"injuries": [],
+"injuries": [
+"Out"
+],
 "jersey": "14",
 "last": "Rourke",
 "name": "Kurtis Rourke",
@@ -31145,10 +31153,10 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4430949.png",
 "height": 77.0,
 "injuries": [],
-"jersey": null,
+"jersey": "64",
 "last": "Blaske",
 "name": "Austin Blaske",
-"pos": "OT",
+"pos": "G",
 "team": "CLE",
 "weight": 310.0,
 "years": 0
@@ -34519,7 +34527,7 @@
 "pos": "DT",
 "team": "MIA",
 "weight": 316.0,
-"years": null
+"years": 3
 },
 "4569465": {
 "birth": "2000-08-22",
@@ -35187,7 +35195,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4571810.png",
 "height": 77.0,
 "injuries": [],
-"jersey": null,
+"jersey": "69",
 "last": "Hanson",
 "name": "C.J. Hanson",
 "pos": "G",
@@ -35530,7 +35538,9 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4574105.png",
 "height": 73.0,
-"injuries": [],
+"injuries": [
+"Out"
+],
 "jersey": "37",
 "last": "Waxter",
 "name": "Isas Waxter",
@@ -35754,7 +35764,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4575665.png",
 "height": 69.0,
-"injuries": [],
+"injuries": [
+"Out"
+],
 "jersey": "4",
 "last": "Cowing",
 "name": "Jacob Cowing",
@@ -39760,7 +39772,7 @@
 "jersey": "73",
 "last": "Williams",
 "name": "Cameron Williams",
-"pos": "OL",
+"pos": "OT",
 "team": "ATL",
 "weight": 317.0,
 "years": 2
@@ -40299,7 +40311,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4686612.png",
 "height": 75.0,
 "injuries": [
-"Questionable"
+"Out"
 ],
 "jersey": "9",
 "last": "Harris",
@@ -41174,7 +41186,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4691556.png",
 "height": 77.0,
-"injuries": [],
+"injuries": [
+"Out"
+],
 "jersey": "69",
 "last": "Cruz Jr.",
 "name": "Enrique Cruz Jr.",
@@ -41225,7 +41239,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4691889.png",
 "height": 71.0,
 "injuries": [],
-"jersey": null,
+"jersey": "39",
 "last": "Desrosiers Jr.",
 "name": "Greg Desrosiers Jr.",
 "pos": "RB",
@@ -42691,7 +42705,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4708486.png",
 "height": 68.0,
 "injuries": [],
-"jersey": null,
+"jersey": "19",
 "last": "Horn Jr.",
 "name": "Jimmy Horn Jr.",
 "pos": "WR",
@@ -44984,9 +44998,7 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4876658.png",
 "height": 81.0,
-"injuries": [
-"Questionable"
-],
+"injuries": [],
 "jersey": "77",
 "last": "Burke",
 "name": "Travis Burke",
@@ -46990,7 +47002,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5082660.png",
 "height": 78.0,
-"injuries": [],
+"injuries": [
+"Out"
+],
 "jersey": "73",
 "last": "Harkey",
 "name": "Alex Harkey",
@@ -47468,9 +47482,7 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5092959.png",
 "height": 77.0,
-"injuries": [
-"Questionable"
-],
+"injuries": [],
 "jersey": "77",
 "last": "Puni",
 "name": "Dominick Puni",
@@ -48586,7 +48598,7 @@
 "jersey": "36",
 "last": "DeWalt IV",
 "name": "Malcolm DeWalt IV",
-"pos": "DB",
+"pos": "CB",
 "team": "CAR",
 "weight": 190.0,
 "years": 0
