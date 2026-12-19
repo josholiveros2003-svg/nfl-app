@@ -1350,6 +1350,9 @@
 "4035791": [
 "JAX"
 ],
+"4035817": [
+"CLE"
+],
 "4035824": [
 "NYJ"
 ],
@@ -2589,6 +2592,9 @@
 "4361776": [
 "GB"
 ],
+"4361777": [
+"NO"
+],
 "4361788": [
 "DET"
 ],
@@ -2888,6 +2894,9 @@
 ],
 "4372070": [
 "KC"
+],
+"4372071": [
+"CLE"
 ],
 "4372096": [
 "DAL"
@@ -3212,6 +3221,9 @@
 ],
 "4426987": [
 "TEN"
+],
+"4426990": [
+"NO"
 ],
 "4427090": [
 "ATL"
@@ -27208,9 +27220,7 @@
 "group": "practiceSquad",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4426990.png",
 "height": 72.0,
-"injuries": [
-"Questionable"
-],
+"injuries": [],
 "jersey": "85",
 "last": "Moreno-Cropper",
 "name": "Jalen Moreno-Cropper",
@@ -32040,7 +32050,9 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4431561.png",
 "height": 75.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "94",
 "last": "Eason",
 "name": "Bryson Eason",
