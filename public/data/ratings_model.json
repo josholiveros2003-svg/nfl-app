@@ -597,7 +597,7 @@
       "snaps": 0.208,
       "snaps_pg": 0.311,
       "snap_share": 0.3,
-      "penalties": 0.064,
+      "penalties": 0.063,
       "penalty_yds": 0.117
      }
     }
@@ -608,20 +608,20 @@
    "players": 311,
    "topStats": [
     [
-     "Pass Rush: QB hits",
-     1.76
+     "Playing Time: Snap share",
+     2.39
     ],
     [
-     "Playing Time: Snap share",
-     1.68
+     "Pass Rush: QB hits",
+     1.59
+    ],
+    [
+     "Tackling: Solo tackles",
+     0.55
     ],
     [
      "Playing Time: Defensive snaps per game",
-     0.78
-    ],
-    [
-     "Playing Time: Defensive snaps",
-     0.72
+     0.51
     ]
    ],
    "categories": {
