@@ -492,9 +492,6 @@
 "3051909": [
 "MIA"
 ],
-"3051911": [
-"IND"
-],
 "3051942": [
 "TB"
 ],
@@ -1398,6 +1395,9 @@
 "4036261": [
 "CHI"
 ],
+"4036275": [
+"IND"
+],
 "4036378": [
 "GB"
 ],
@@ -2079,6 +2079,9 @@
 "4243916": [
 "LV"
 ],
+"4243923": [
+"IND"
+],
 "4243956": [
 "HOU"
 ],
@@ -2129,6 +2132,9 @@
 ],
 "4248047": [
 "NO"
+],
+"4248425": [
+"MIA"
 ],
 "4248455": [
 "SEA"
@@ -3455,6 +3461,9 @@
 ],
 "4429035": [
 "DET"
+],
+"4429036": [
+"MIA"
 ],
 "4429040": [
 "NO"
@@ -4947,6 +4956,9 @@
 "4685759": [
 "PHI"
 ],
+"4685970": [
+"IND"
+],
 "4685978": [
 "LV"
 ],
@@ -5180,6 +5192,9 @@
 ],
 "4695404": [
 "NYJ"
+],
+"4695607": [
+"MIA"
 ],
 "4695609": [
 "MIN"
@@ -17541,9 +17556,7 @@
 "group": "injuredReserveOrOut",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4240896.png",
 "height": 77.0,
-"injuries": [
-"Injured Reserve"
-],
+"injuries": [],
 "jersey": "72",
 "last": "Clemons",
 "name": "Micheal Clemons",
@@ -18644,12 +18657,10 @@
 "birth": "1999-05-25",
 "college": "Liberty",
 "first": "Malik",
-"group": "injuredReserveOrOut",
+"group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4242512.png",
 "height": 73.0,
-"injuries": [
-"Injured Reserve"
-],
+"injuries": [],
 "jersey": "2",
 "last": "Willis",
 "name": "Malik Willis",
@@ -23368,7 +23379,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4362523.png",
 "height": 76.0,
 "injuries": [
-"Out"
+"Injured Reserve"
 ],
 "jersey": "86",
 "last": "Mallory",
@@ -37939,9 +37950,7 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4682909.png",
 "height": 70.0,
-"injuries": [
-"Questionable"
-],
+"injuries": [],
 "jersey": "27",
 "last": "Walley",
 "name": "Justin Walley",
@@ -46228,7 +46237,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4921438.png",
 "height": 78.0,
 "injuries": [
-"Doubtful"
+"Out"
 ],
 "jersey": "74",
 "last": "Lomu",
