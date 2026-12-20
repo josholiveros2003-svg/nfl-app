@@ -1,10 +1,10 @@
 {
  "all": {
   "model": {
-   "games": 480,
-   "correct": 319,
+   "games": 481,
+   "correct": 320,
    "accuracy": 66.5,
-   "brier": 0.2102,
+   "brier": 0.21,
    "calibration": [
     {
      "band": "50-60%",
@@ -14,9 +14,9 @@
     },
     {
      "band": "60-70%",
-     "games": 189,
+     "games": 190,
      "predicted": 63.5,
-     "actual": 61.4
+     "actual": 61.6
     },
     {
      "band": "70-80%",
@@ -33,10 +33,10 @@
    ]
   },
   "modelWithoutMarket": {
-   "games": 480,
-   "correct": 312,
-   "accuracy": 65.0,
-   "brier": 0.2169,
+   "games": 481,
+   "correct": 313,
+   "accuracy": 65.1,
+   "brier": 0.2167,
    "calibration": [
     {
      "band": "50-60%",
@@ -46,9 +46,9 @@
     },
     {
      "band": "60-70%",
-     "games": 125,
+     "games": 126,
      "predicted": 64.7,
-     "actual": 66.4
+     "actual": 66.7
     },
     {
      "band": "70-80%",
@@ -59,36 +59,36 @@
     {
      "band": "80-100%",
      "games": 47,
-     "predicted": 84.8,
+     "predicted": 84.9,
      "actual": 87.2
     }
    ]
   },
   "homeTeam": {
-   "games": 480,
-   "correct": 255,
-   "accuracy": 53.1,
-   "brier": 0.2505,
+   "games": 481,
+   "correct": 256,
+   "accuracy": 53.2,
+   "brier": 0.2504,
    "calibration": [
     {
      "band": "50-60%",
-     "games": 480,
+     "games": 481,
      "predicted": 57.0,
-     "actual": 53.1
+     "actual": 53.2
     }
    ]
   },
   "vegas": {
-   "games": 480,
-   "correct": 319,
+   "games": 481,
+   "correct": 320,
    "accuracy": 66.5,
-   "brier": 0.2115,
+   "brier": 0.2114,
    "calibration": [
     {
      "band": "50-60%",
-     "games": 238,
+     "games": 239,
      "predicted": 57.4,
-     "actual": 56.7
+     "actual": 56.9
     },
     {
      "band": "60-70%",
@@ -225,10 +225,10 @@
  },
  "2026": {
   "model": {
-   "games": 209,
-   "correct": 142,
-   "accuracy": 67.9,
-   "brier": 0.2076,
+   "games": 210,
+   "correct": 143,
+   "accuracy": 68.1,
+   "brier": 0.2073,
    "calibration": [
     {
      "band": "50-60%",
@@ -238,9 +238,9 @@
     },
     {
      "band": "60-70%",
-     "games": 91,
+     "games": 92,
      "predicted": 63.1,
-     "actual": 67.0
+     "actual": 67.4
     },
     {
      "band": "70-80%",
@@ -257,10 +257,10 @@
    ]
   },
   "modelWithoutMarket": {
-   "games": 209,
-   "correct": 136,
-   "accuracy": 65.1,
-   "brier": 0.2163,
+   "games": 210,
+   "correct": 137,
+   "accuracy": 65.2,
+   "brier": 0.2158,
    "calibration": [
     {
      "band": "50-60%",
@@ -270,9 +270,9 @@
     },
     {
      "band": "60-70%",
-     "games": 53,
+     "games": 54,
      "predicted": 64.6,
-     "actual": 62.3
+     "actual": 63.0
     },
     {
      "band": "70-80%",
@@ -289,30 +289,30 @@
    ]
   },
   "homeTeam": {
-   "games": 209,
-   "correct": 109,
-   "accuracy": 52.2,
-   "brier": 0.2519,
+   "games": 210,
+   "correct": 110,
+   "accuracy": 52.4,
+   "brier": 0.2516,
    "calibration": [
     {
      "band": "50-60%",
-     "games": 209,
+     "games": 210,
      "predicted": 57.0,
-     "actual": 52.2
+     "actual": 52.4
     }
    ]
   },
   "vegas": {
-   "games": 209,
-   "correct": 142,
-   "accuracy": 67.9,
-   "brier": 0.21,
+   "games": 210,
+   "correct": 143,
+   "accuracy": 68.1,
+   "brier": 0.2098,
    "calibration": [
     {
      "band": "50-60%",
-     "games": 105,
+     "games": 106,
      "predicted": 57.6,
-     "actual": 58.1
+     "actual": 58.5
     },
     {
      "band": "60-70%",
@@ -336,103 +336,103 @@
   }
  },
  "fittedWeights": {
-  "home": 1.833,
+  "home": 1.835,
   "offense": 0.314,
   "defense": 0.086,
   "special": -0.044,
   "form": 0.089,
-  "adjusted": 0.241,
+  "adjusted": 0.242,
   "lastSeason": 0.552,
-  "injuries": 1.112
+  "injuries": 1.113
  },
- "fittedMarginSD": 12.41,
+ "fittedMarginSD": 12.4,
  "calibratedMarginSD": 10.75,
  "fittedMarketWeight": 0.95,
  "marginSDForMarketWeight": 10.75,
  "marketBlendCurve": {
   "0.00": {
-   "accuracy": 65.0,
-   "brier": 0.2169
+   "accuracy": 65.1,
+   "brier": 0.2167
   },
   "0.05": {
-   "accuracy": 65.8,
-   "brier": 0.2163
+   "accuracy": 65.9,
+   "brier": 0.2161
   },
   "0.10": {
-   "accuracy": 65.6,
-   "brier": 0.2156
+   "accuracy": 65.7,
+   "brier": 0.2154
   },
   "0.15": {
-   "accuracy": 65.2,
-   "brier": 0.215
+   "accuracy": 65.3,
+   "brier": 0.2148
   },
   "0.20": {
-   "accuracy": 65.2,
-   "brier": 0.2144
+   "accuracy": 65.3,
+   "brier": 0.2142
   },
   "0.25": {
-   "accuracy": 65.0,
-   "brier": 0.2139
+   "accuracy": 65.1,
+   "brier": 0.2136
   },
   "0.30": {
-   "accuracy": 65.6,
-   "brier": 0.2133
+   "accuracy": 65.7,
+   "brier": 0.2131
   },
   "0.35": {
-   "accuracy": 65.6,
-   "brier": 0.2128
+   "accuracy": 65.7,
+   "brier": 0.2126
   },
   "0.40": {
-   "accuracy": 65.8,
-   "brier": 0.2124
+   "accuracy": 65.9,
+   "brier": 0.2122
   },
   "0.45": {
-   "accuracy": 65.6,
-   "brier": 0.2119
+   "accuracy": 65.7,
+   "brier": 0.2117
   },
   "0.50": {
-   "accuracy": 66.2,
-   "brier": 0.2116
+   "accuracy": 66.3,
+   "brier": 0.2114
   },
   "0.55": {
-   "accuracy": 66.0,
-   "brier": 0.2112
+   "accuracy": 66.1,
+   "brier": 0.211
   },
   "0.60": {
-   "accuracy": 66.0,
-   "brier": 0.2109
-  },
-  "0.65": {
-   "accuracy": 65.4,
+   "accuracy": 66.1,
    "brier": 0.2107
   },
-  "0.70": {
-   "accuracy": 65.8,
+  "0.65": {
+   "accuracy": 65.5,
    "brier": 0.2105
   },
-  "0.75": {
-   "accuracy": 66.2,
+  "0.70": {
+   "accuracy": 65.9,
    "brier": 0.2103
   },
-  "0.80": {
-   "accuracy": 66.2,
+  "0.75": {
+   "accuracy": 66.3,
    "brier": 0.2102
+  },
+  "0.80": {
+   "accuracy": 66.3,
+   "brier": 0.2101
   },
   "0.85": {
    "accuracy": 66.5,
-   "brier": 0.2102
+   "brier": 0.21
   },
   "0.90": {
    "accuracy": 66.5,
-   "brier": 0.2101
+   "brier": 0.21
   },
   "0.95": {
    "accuracy": 66.5,
-   "brier": 0.2102
+   "brier": 0.21
   },
   "1.00": {
    "accuracy": 66.5,
-   "brier": 0.2103
+   "brier": 0.2101
   }
  }
 }
