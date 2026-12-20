@@ -1,24 +1,24 @@
 {
  "teams": {
   "offense": {
-   "r2": 0.19,
+   "r2": 0.18,
    "players": 64,
    "topStats": [
     [
      "red_zone: Red zone TD %",
-     1.43
+     1.3
     ],
     [
      "rushing: Yards per carry",
-     0.89
-    ],
-    [
-     "rushing: Rushing TDs",
-     0.67
+     1.06
     ],
     [
      "situational: First downs per game",
-     0.66
+     0.88
+    ],
+    [
+     "overview: Time of possession / game",
+     0.65
     ]
    ],
    "categories": {
@@ -26,57 +26,57 @@
      "r2": 0.23,
      "learned": true,
      "weights": {
-      "ppg": 0.211,
-      "ypg": 0.081,
-      "ypp": 0.108,
+      "ppg": 0.212,
+      "ypg": 0.073,
+      "ypp": 0.113,
       "epa": 0.15,
-      "success": 0.322,
+      "success": 0.327,
       "to": 0.05,
-      "top": 0.078
+      "top": 0.074
      }
     },
     "passing": {
-     "r2": 0.17,
+     "r2": 0.15,
      "learned": true,
      "weights": {
-      "pass_ypg": 0.025,
-      "cmp_pct": 0.075,
-      "net_ypa": 0.238,
-      "pass_td": 0.166,
+      "pass_ypg": 0.035,
+      "cmp_pct": 0.071,
+      "net_ypa": 0.241,
+      "pass_td": 0.163,
       "ints": 0.075,
       "sacks": 0.176,
-      "epa_db": 0.245
+      "epa_db": 0.239
      }
     },
     "rushing": {
      "r2": 0.26,
      "learned": true,
      "weights": {
-      "rush_ypg": 0.02,
-      "ypc": 0.158,
-      "rush_td": 0.247,
+      "rush_ypg": 0.001,
+      "ypc": 0.17,
+      "rush_td": 0.238,
       "explosive_run": 0.05,
-      "stuffed": 0.169,
-      "rush_epa": 0.153,
-      "rush_success": 0.203
+      "stuffed": 0.151,
+      "rush_epa": 0.16,
+      "rush_success": 0.229
      }
     },
     "receiving": {
-     "r2": 0.11,
+     "r2": 0.1,
      "learned": true,
      "weights": {
-      "yac_pg": 0.45,
-      "ypr": 0.55
+      "yac_pg": 0.447,
+      "ypr": 0.553
      }
     },
     "third_down": {
      "r2": 0.11,
      "learned": true,
      "weights": {
-      "third": 0.591,
+      "third": 0.583,
       "third_short": 0.075,
       "third_long": 0.075,
-      "to_go": 0.259
+      "to_go": 0.267
      }
     },
     "fourth_down": {
@@ -91,19 +91,19 @@
      "r2": 0.19,
      "learned": true,
      "weights": {
-      "rz": 0.503,
+      "rz": 0.505,
       "rz_score": 0.1,
       "gtg": 0.075,
-      "rz_pg": 0.322
+      "rz_pg": 0.32
      }
     },
     "situational": {
      "r2": 0.19,
      "learned": true,
      "weights": {
-      "fd_pg": 0.642,
+      "fd_pg": 0.649,
       "three_out": 0.18,
-      "pen_pg": 0.103,
+      "pen_pg": 0.096,
       "pen_yds_pg": 0.075
      }
     }
@@ -115,52 +115,52 @@
    "topStats": [
     [
      "pass_defense: Completion % allowed",
-     1.16
-    ],
-    [
-     "overview: Defensive TDs",
-     1.0
+     1.18
     ],
     [
      "run_defense: Runs of 10+ allowed",
-     0.97
+     0.99
+    ],
+    [
+     "overview: Defensive TDs",
+     0.93
     ],
     [
      "third_down: 3rd & short (1-3 yds) % allowed",
-     0.58
+     0.57
     ]
    ],
    "categories": {
     "overview": {
-     "r2": 0.25,
+     "r2": 0.26,
      "learned": true,
      "weights": {
-      "ypp": 0.206,
-      "epa": 0.291,
-      "success": 0.503
+      "ypp": 0.211,
+      "epa": 0.293,
+      "success": 0.496
      }
     },
     "pass_defense": {
-     "r2": 0.0,
+     "r2": 0.01,
      "learned": true,
      "weights": {
-      "cmp_pct": 0.217,
+      "cmp_pct": 0.209,
       "net_ypa": 0.1,
-      "pass_td": 0.153,
+      "pass_td": 0.169,
       "ints": 0.075,
       "sack_rate": 0.075,
-      "qb_hits": 0.157,
-      "epa_db": 0.223
+      "qb_hits": 0.15,
+      "epa_db": 0.222
      }
     },
     "run_defense": {
      "r2": 0.05,
      "learned": true,
      "weights": {
-      "rush_ypg": 0.209,
-      "ypc": 0.168,
-      "rush_td": 0.128,
-      "explosive_run": 0.22,
+      "rush_ypg": 0.19,
+      "ypc": 0.185,
+      "rush_td": 0.135,
+      "explosive_run": 0.215,
       "stuffed": 0.075,
       "tfl": 0.05,
       "rush_epa": 0.15
@@ -170,10 +170,10 @@
      "r2": 0.11,
      "learned": true,
      "weights": {
-      "third": 0.606,
+      "third": 0.593,
       "third_short": 0.075,
       "third_long": 0.075,
-      "to_go": 0.244
+      "to_go": 0.257
      }
     },
     "fourth_down": {
@@ -188,10 +188,10 @@
      "r2": 0.21,
      "learned": true,
      "weights": {
-      "rz": 0.5,
+      "rz": 0.501,
       "rz_score": 0.1,
       "gtg": 0.075,
-      "rz_pg": 0.325
+      "rz_pg": 0.324
      }
     },
     "situational": {
@@ -199,8 +199,8 @@
      "learned": true,
      "weights": {
       "fd_pg": 0.639,
-      "three_out": 0.198,
-      "pen_pg": 0.088,
+      "three_out": 0.2,
+      "pen_pg": 0.086,
       "pen_yds_pg": 0.075
      }
     }
@@ -212,19 +212,19 @@
    "topStats": [
     [
      "kicking: Extra point %",
-     1.44
+     1.43
     ],
     [
      "punting: Punts per game",
-     0.97
+     0.99
     ],
     [
      "kicking: FG 40\u201349 yards",
-     0.81
+     0.74
     ],
     [
      "kicking: Longest field goal",
-     0.47
+     0.44
     ]
    ],
    "categories": {
@@ -234,21 +234,21 @@
      "weights": {
       "fg_pct": 0.225,
       "fg_0_39": 0.025,
-      "fg_40_49": 0.219,
+      "fg_40_49": 0.215,
       "fg_50": 0.075,
-      "fg_long": 0.125,
-      "xp_pct": 0.332
+      "fg_long": 0.12,
+      "xp_pct": 0.34
      }
     },
     "punting": {
      "r2": 0.0,
      "learned": true,
      "weights": {
-      "punts_pg": 0.22,
-      "gross": 0.157,
-      "net": 0.368,
-      "in20": 0.159,
-      "tb": 0.095
+      "punts_pg": 0.247,
+      "gross": 0.171,
+      "net": 0.343,
+      "in20": 0.169,
+      "tb": 0.069
      }
     },
     "returns": {
@@ -264,8 +264,8 @@
      "r2": 0.0,
      "learned": true,
      "weights": {
-      "kr_allowed": 0.46,
-      "pr_allowed": 0.25,
+      "kr_allowed": 0.476,
+      "pr_allowed": 0.235,
       "ret_td_allowed": 0.29
      }
     }
@@ -274,24 +274,24 @@
  },
  "players": {
   "QB": {
-   "r2": 0.54,
-   "players": 83,
+   "r2": 0.58,
+   "players": 84,
    "topStats": [
     [
      "Passing: Passing TDs",
-     2.0
+     2.02
     ],
     [
      "Passing: TD rate",
-     1.46
+     1.35
+    ],
+    [
+     "Playing Time: Offensive snaps",
+     1.09
     ],
     [
      "Rushing: Rushing TDs",
-     1.15
-    ],
-    [
-     "Playing Time: Penalty yards",
-     0.99
+     1.08
     ]
    ],
    "categories": {
@@ -299,80 +299,80 @@
      "r2": 0.33,
      "learned": true,
      "weights": {
-      "pass_yds": 0.037,
-      "pass_ypg": 0.062,
+      "pass_yds": 0.045,
+      "pass_ypg": 0.07,
       "cmp_pct": 0.05,
-      "ypa": 0.067,
-      "pass_td": 0.137,
+      "ypa": 0.068,
+      "pass_td": 0.136,
       "rating": 0.025,
       "net_ypa": 0.125,
-      "td_rate": 0.2,
+      "td_rate": 0.197,
       "int_rate": 0.05,
       "sack_rate": 0.025,
-      "epa_db": 0.188,
-      "cpoe": 0.027,
-      "pass_20": 0.007
+      "epa_db": 0.18,
+      "cpoe": 0.026,
+      "pass_20": 0.003
      }
     },
-    "rushing": {
-     "r2": 0.17,
-     "learned": true,
-     "weights": {
-      "rush_ypg": 0.1,
-      "ypc": 0.1,
-      "rush_td": 0.288,
-      "rush_10": 0.295,
-      "rush_fd": 0.025,
-      "rush_epa": 0.1,
-      "fumbles": 0.092
-     }
-    },
-    "playing_time": {
-     "r2": 0.17,
-     "learned": true,
-     "weights": {
-      "snaps": 0.207,
-      "snaps_pg": 0.312,
-      "snap_share": 0.3,
-      "penalties": 0.072,
-      "penalty_yds": 0.109
-     }
-    }
-   }
-  },
-  "RB": {
-   "r2": 0.52,
-   "players": 123,
-   "topStats": [
-    [
-     "Rushing: Rushing TDs",
-     1.25
-    ],
-    [
-     "Rushing: Runs of 10+ yards",
-     1.09
-    ],
-    [
-     "Receiving: Catches of 20+ yards",
-     1.05
-    ],
-    [
-     "Playing Time: Snap share",
-     0.85
-    ]
-   ],
-   "categories": {
     "rushing": {
      "r2": 0.18,
      "learned": true,
      "weights": {
       "rush_ypg": 0.1,
       "ypc": 0.1,
-      "rush_td": 0.28,
-      "rush_10": 0.314,
+      "rush_td": 0.311,
+      "rush_10": 0.231,
       "rush_fd": 0.025,
       "rush_epa": 0.1,
-      "fumbles": 0.082
+      "fumbles": 0.132
+     }
+    },
+    "playing_time": {
+     "r2": 0.16,
+     "learned": true,
+     "weights": {
+      "snaps": 0.19,
+      "snaps_pg": 0.285,
+      "snap_share": 0.323,
+      "penalties": 0.094,
+      "penalty_yds": 0.107
+     }
+    }
+   }
+  },
+  "RB": {
+   "r2": 0.51,
+   "players": 123,
+   "topStats": [
+    [
+     "Rushing: Rushing TDs",
+     1.29
+    ],
+    [
+     "Receiving: Catches of 20+ yards",
+     1.15
+    ],
+    [
+     "Rushing: Runs of 10+ yards",
+     0.99
+    ],
+    [
+     "Playing Time: Snap share",
+     0.97
+    ]
+   ],
+   "categories": {
+    "rushing": {
+     "r2": 0.19,
+     "learned": true,
+     "weights": {
+      "rush_ypg": 0.1,
+      "ypc": 0.1,
+      "rush_td": 0.28,
+      "rush_10": 0.256,
+      "rush_fd": 0.045,
+      "rush_epa": 0.1,
+      "fumbles": 0.119
      }
     },
     "receiving": {
@@ -380,12 +380,12 @@
      "learned": true,
      "weights": {
       "rec_ypg": 0.125,
-      "rec": 0.262,
-      "targets": 0.042,
-      "catch_rate": 0.094,
+      "rec": 0.271,
+      "targets": 0.027,
+      "catch_rate": 0.078,
       "ypr": 0.05,
-      "rec_td": 0.104,
-      "yac": 0.223,
+      "rec_td": 0.109,
+      "yac": 0.24,
       "rec_epa": 0.1
      }
     },
@@ -393,11 +393,11 @@
      "r2": 0.21,
      "learned": true,
      "weights": {
-      "snaps": 0.166,
-      "snaps_pg": 0.268,
-      "snap_share": 0.351,
-      "penalties": 0.058,
-      "penalty_yds": 0.157
+      "snaps": 0.153,
+      "snaps_pg": 0.276,
+      "snap_share": 0.352,
+      "penalties": 0.059,
+      "penalty_yds": 0.16
      }
     },
     "returns": {
@@ -405,45 +405,45 @@
      "learned": true,
      "weights": {
       "kr_avg": 0.2,
-      "pr_avg": 0.474,
-      "ret_td": 0.326
+      "pr_avg": 0.472,
+      "ret_td": 0.328
      }
     }
    }
   },
   "WR": {
    "r2": 0.71,
-   "players": 245,
+   "players": 243,
    "topStats": [
     [
      "Receiving: Targets",
-     2.05
+     1.85
     ],
     [
      "Receiving: Receptions",
-     1.66
+     1.56
     ],
     [
      "Receiving: Receiving yards per game",
-     0.98
+     1.05
     ],
     [
      "Receiving: Receiving yards",
-     0.98
+     1.05
     ]
    ],
    "categories": {
     "receiving": {
-     "r2": 0.45,
+     "r2": 0.47,
      "learned": true,
      "weights": {
       "rec_ypg": 0.125,
-      "rec": 0.161,
-      "targets": 0.171,
-      "catch_rate": 0.109,
+      "rec": 0.157,
+      "targets": 0.167,
+      "catch_rate": 0.106,
       "ypr": 0.05,
-      "rec_td": 0.095,
-      "yac": 0.189,
+      "rec_td": 0.102,
+      "yac": 0.193,
       "rec_epa": 0.1
      }
     },
@@ -451,9 +451,9 @@
      "r2": 0.2,
      "learned": true,
      "weights": {
-      "snaps": 0.201,
-      "snaps_pg": 0.306,
-      "snap_share": 0.3,
+      "snaps": 0.16,
+      "snaps_pg": 0.336,
+      "snap_share": 0.31,
       "penalties": 0.05,
       "penalty_yds": 0.144
      }
@@ -476,8 +476,8 @@
      "learned": true,
      "weights": {
       "kr_avg": 0.2,
-      "pr_avg": 0.464,
-      "ret_td": 0.336
+      "pr_avg": 0.445,
+      "ret_td": 0.355
      }
     }
    }
@@ -488,34 +488,33 @@
    "topStats": [
     [
      "Receiving: Targets",
-     1.56
+     1.53
     ],
     [
      "Receiving: Receptions",
-     1.52
+     1.49
     ],
     [
      "Receiving: Receiving TDs",
-     1.1
+     1.14
     ],
     [
      "Receiving: Receiving yards per game",
-     0.94
+     0.96
     ]
    ],
    "categories": {
     "receiving": {
-     "r2": 0.43,
+     "r2": 0.44,
      "learned": true,
      "weights": {
-      "rec_yds": 0.02,
-      "rec_ypg": 0.145,
-      "rec": 0.141,
-      "targets": 0.149,
-      "catch_rate": 0.121,
+      "rec_ypg": 0.125,
+      "rec": 0.151,
+      "targets": 0.172,
+      "catch_rate": 0.103,
       "ypr": 0.05,
-      "rec_td": 0.101,
-      "yac": 0.173,
+      "rec_td": 0.109,
+      "yac": 0.19,
       "rec_epa": 0.1
      }
     },
@@ -523,11 +522,11 @@
      "r2": 0.2,
      "learned": true,
      "weights": {
-      "snaps": 0.208,
-      "snaps_pg": 0.312,
-      "snap_share": 0.3,
+      "snaps": 0.187,
+      "snaps_pg": 0.326,
+      "snap_share": 0.306,
       "penalties": 0.05,
-      "penalty_yds": 0.13
+      "penalty_yds": 0.131
      }
     },
     "rushing": {
@@ -551,24 +550,24 @@
    }
   },
   "OL": {
-   "r2": 0.3,
-   "players": 391,
+   "r2": 0.29,
+   "players": 390,
    "topStats": [
     [
      "Playing Time: Offensive snaps",
-     2.16
+     2.14
     ],
     [
      "Playing Time: Offensive snaps per game",
-     2.16
+     2.14
     ],
     [
      "Run Blocking: Team yards per carry",
-     0.83
+     0.76
     ],
     [
      "Pass Protection: Team sacks taken",
-     0.39
+     0.46
     ]
    ],
    "categories": {
@@ -576,8 +575,8 @@
      "r2": 0.0,
      "learned": true,
      "weights": {
-      "sacks": 0.663,
-      "epa_db": 0.187,
+      "sacks": 0.675,
+      "epa_db": 0.175,
       "net_ypa": 0.15
      }
     },
@@ -585,77 +584,77 @@
      "r2": 0.0,
      "learned": true,
      "weights": {
-      "ypc": 0.493,
-      "stuffed": 0.174,
+      "ypc": 0.451,
+      "stuffed": 0.211,
       "rush_success": 0.125,
-      "rush_epa": 0.208
+      "rush_epa": 0.213
      }
     },
     "playing_time": {
      "r2": 0.21,
      "learned": true,
      "weights": {
-      "snaps": 0.208,
-      "snaps_pg": 0.31,
+      "snaps": 0.192,
+      "snaps_pg": 0.32,
       "snap_share": 0.3,
-      "penalties": 0.063,
-      "penalty_yds": 0.119
+      "penalties": 0.072,
+      "penalty_yds": 0.116
      }
     }
    }
   },
   "DL": {
-   "r2": 0.5,
-   "players": 311,
+   "r2": 0.51,
+   "players": 310,
    "topStats": [
     [
      "Playing Time: Snap share",
-     2.38
+     2.3
     ],
     [
      "Pass Rush: QB hits",
-     1.59
+     1.55
+    ],
+    [
+     "Playing Time: Defensive snaps per game",
+     0.9
     ],
     [
      "Tackling: Solo tackles",
-     0.57
-    ],
-    [
-     "Tackling: Forced fumbles",
-     0.51
+     0.61
     ]
    ],
    "categories": {
     "pass_rush": {
-     "r2": 0.15,
+     "r2": 0.14,
      "learned": true,
      "weights": {
       "sacks": 0.25,
-      "qb_hits": 0.378,
-      "tfl": 0.372
+      "qb_hits": 0.38,
+      "tfl": 0.37
      }
     },
     "tackling": {
      "r2": 0.19,
      "learned": true,
      "weights": {
-      "tackles": 0.159,
-      "tackles_pg": 0.009,
-      "solo": 0.209,
-      "tfl": 0.35,
-      "ff": 0.193,
-      "fr": 0.08
+      "tackles": 0.158,
+      "tackles_pg": 0.008,
+      "solo": 0.211,
+      "tfl": 0.349,
+      "ff": 0.192,
+      "fr": 0.081
      }
     },
     "playing_time": {
-     "r2": 0.21,
+     "r2": 0.2,
      "learned": true,
      "weights": {
-      "snaps": 0.174,
-      "snaps_pg": 0.274,
-      "snap_share": 0.33,
-      "penalties": 0.054,
-      "penalty_yds": 0.169
+      "snaps": 0.176,
+      "snaps_pg": 0.312,
+      "snap_share": 0.3,
+      "penalties": 0.05,
+      "penalty_yds": 0.161
      }
     },
     "coverage": {
@@ -670,24 +669,24 @@
    }
   },
   "LB": {
-   "r2": 0.33,
-   "players": 301,
+   "r2": 0.35,
+   "players": 298,
    "topStats": [
     [
+     "Playing Time: Defensive snaps",
+     1.87
+    ],
+    [
      "Pass Rush: QB hits",
-     1.68
+     1.71
     ],
     [
      "Tackling: Forced fumbles",
-     1.31
-    ],
-    [
-     "Playing Time: Defensive snaps",
-     1.22
+     1.24
     ],
     [
      "Playing Time: Defensive snaps per game",
-     1.22
+     0.72
     ]
    ],
    "categories": {
@@ -696,10 +695,10 @@
      "learned": true,
      "weights": {
       "tackles": 0.15,
-      "solo": 0.278,
+      "solo": 0.277,
       "tfl": 0.302,
-      "ff": 0.189,
-      "fr": 0.081
+      "ff": 0.187,
+      "fr": 0.084
      }
     },
     "pass_rush": {
@@ -707,8 +706,8 @@
      "learned": true,
      "weights": {
       "sacks": 0.25,
-      "qb_hits": 0.368,
-      "tfl": 0.382
+      "qb_hits": 0.369,
+      "tfl": 0.381
      }
     },
     "coverage": {
@@ -716,42 +715,42 @@
      "learned": true,
      "weights": {
       "ints": 0.2,
-      "pd": 0.589,
-      "def_td": 0.211
+      "pd": 0.586,
+      "def_td": 0.214
      }
     },
     "playing_time": {
      "r2": 0.2,
      "learned": true,
      "weights": {
-      "snaps": 0.207,
-      "snaps_pg": 0.311,
-      "snap_share": 0.315,
+      "snaps": 0.18,
+      "snaps_pg": 0.341,
+      "snap_share": 0.3,
       "penalties": 0.05,
-      "penalty_yds": 0.118
+      "penalty_yds": 0.129
      }
     }
    }
   },
   "DB": {
-   "r2": 0.32,
-   "players": 411,
+   "r2": 0.33,
+   "players": 408,
    "topStats": [
     [
-     "Playing Time: Defensive snaps per game",
-     1.13
-    ],
-    [
      "Playing Time: Defensive snaps",
-     1.12
+     1.74
     ],
     [
-     "Playing Time: Snap share",
-     1.01
+     "Playing Time: Defensive snaps per game",
+     0.94
     ],
     [
      "Coverage: Passes defended",
-     0.72
+     0.71
+    ],
+    [
+     "Playing Time: Snap share",
+     0.67
     ]
    ],
    "categories": {
@@ -760,8 +759,8 @@
      "learned": true,
      "weights": {
       "ints": 0.2,
-      "pd": 0.618,
-      "def_td": 0.182
+      "pd": 0.615,
+      "def_td": 0.185
      }
     },
     "tackling": {
@@ -769,75 +768,75 @@
      "learned": true,
      "weights": {
       "tackles": 0.15,
-      "solo": 0.266,
-      "tfl": 0.271,
-      "ff": 0.222,
-      "fr": 0.092
+      "solo": 0.264,
+      "tfl": 0.272,
+      "ff": 0.22,
+      "fr": 0.094
      }
     },
     "playing_time": {
      "r2": 0.2,
      "learned": true,
      "weights": {
-      "snaps": 0.195,
-      "snaps_pg": 0.298,
+      "snaps": 0.17,
+      "snaps_pg": 0.317,
       "snap_share": 0.3,
-      "penalties": 0.076,
-      "penalty_yds": 0.131
+      "penalties": 0.083,
+      "penalty_yds": 0.13
      }
     },
     "pass_rush": {
-     "r2": 0.12,
+     "r2": 0.11,
      "learned": true,
      "weights": {
       "sacks": 0.25,
-      "qb_hits": 0.236,
-      "tfl": 0.514
+      "qb_hits": 0.232,
+      "tfl": 0.518
      }
     },
     "returns": {
-     "r2": 0.05,
+     "r2": 0.08,
      "learned": true,
      "weights": {
       "kr_avg": 0.2,
-      "pr_avg": 0.239,
-      "ret_td": 0.561
+      "pr_avg": 0.235,
+      "ret_td": 0.565
      }
     }
    }
   },
   "K": {
-   "r2": 0.04,
-   "players": 55,
+   "r2": 0.08,
+   "players": 56,
    "topStats": [
     [
      "Kicking: Extra point %",
-     0.9
+     0.87
+    ],
+    [
+     "Playing Time: Special teams snaps",
+     0.77
     ],
     [
      "Kicking: Longest field goal",
-     0.64
-    ],
-    [
-     "Playing Time: Snap share",
      0.61
     ],
     [
      "Kicking: FG 40\u201349 yards",
-     0.55
+     0.51
     ]
    ],
    "categories": {
     "kicking": {
-     "r2": 0.04,
+     "r2": 0.05,
      "learned": true,
      "weights": {
       "fg_pct": 0.225,
-      "fg_made": 0.04,
+      "fg_made": 0.054,
       "fg_40": 0.169,
       "fg_50": 0.075,
-      "fg_long": 0.212,
-      "xp_pct": 0.279
+      "fg_long": 0.208,
+      "xp_pct": 0.27
      }
     },
     "playing_time": {
@@ -858,19 +857,19 @@
    "topStats": [
     [
      "Punting: Gross average",
-     0.56
+     0.49
     ],
     [
-     "Punting: Touchbacks",
-     0.12
+     "Playing Time: Special teams snaps",
+     0.24
     ],
     [
      "Punting: Net average",
-     0.12
+     0.16
     ],
     [
-     "Playing Time: Penalty yards",
-     0.11
+     "Punting: Touchbacks",
+     0.1
     ]
    ],
    "categories": {
@@ -878,10 +877,10 @@
      "r2": 0.0,
      "learned": true,
      "weights": {
-      "gross": 0.44,
-      "net": 0.325,
+      "gross": 0.411,
+      "net": 0.356,
       "in20": 0.1,
-      "tb": 0.136
+      "tb": 0.134
      }
     },
     "playing_time": {
@@ -889,8 +888,8 @@
      "learned": true,
      "weights": {
       "snaps_pg": 0.1,
-      "snap_share": 0.794,
-      "penalties": 0.056,
+      "snap_share": 0.791,
+      "penalties": 0.059,
       "penalty_yds": 0.05
      }
     }
@@ -899,20 +898,14 @@
   "LS": {
    "r2": 0.0,
    "players": 59,
-   "topStats": [
-    [
-     "Playing Time: Penalty yards",
-     0.54
-    ]
-   ],
+   "topStats": [],
    "categories": {
     "playing_time": {
      "r2": 0.04,
      "learned": true,
      "weights": {
-      "snaps": 0.0,
       "snaps_pg": 0.1,
-      "snap_share": 0.799,
+      "snap_share": 0.8,
       "penalties": 0.05,
       "penalty_yds": 0.05
      }
@@ -928,13 +921,13 @@
    "special": 0.75
   },
   "players": {
-   "QB": 0.74,
+   "QB": 0.76,
    "RB": 0.72,
    "WR": 0.84,
    "TE": 0.84,
-   "OL": 0.55,
+   "OL": 0.54,
    "DL": 0.71,
-   "LB": 0.58,
+   "LB": 0.59,
    "DB": 0.57,
    "K": 0.3,
    "P": 0.3,
