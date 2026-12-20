@@ -1641,6 +1641,9 @@
 "4046528": [
 "MIA"
 ],
+"4046536": [
+"LA"
+],
 "4046537": [
 "MIN"
 ],
@@ -2273,6 +2276,9 @@
 ],
 "4258206": [
 "GB"
+],
+"4258485": [
+"LA"
 ],
 "4258595": [
 "CHI"
@@ -6583,7 +6589,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/15168.png",
 "height": 73.0,
-"injuries": [],
+"injuries": [
+"Out"
+],
 "jersey": "11",
 "last": "Keenum",
 "name": "Case Keenum",
@@ -13203,7 +13211,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3929630.png",
 "height": 72.0,
-"injuries": [],
+"injuries": [
+"Out"
+],
 "jersey": "26",
 "last": "Barkley",
 "name": "Saquon Barkley",
@@ -19073,7 +19083,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4243315.png",
 "height": 71.0,
-"injuries": [],
+"injuries": [
+"Out"
+],
 "jersey": "36",
 "last": "Ahmed",
 "name": "Salvon Ahmed",
@@ -21639,7 +21651,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4360698.png",
 "height": 77.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "14",
 "last": "Milton III",
 "name": "Joe Milton III",
@@ -23432,7 +23446,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4362506.png",
 "height": 78.0,
 "injuries": [
-"Questionable"
+"Out"
 ],
 "jersey": "15",
 "last": "Rousseau",
@@ -24709,7 +24723,9 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4372020.png",
 "height": 71.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "29",
 "last": "Jobe",
 "name": "Josh Jobe",
@@ -26461,7 +26477,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4426385.png",
 "height": 73.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "26",
 "last": "Charbonnet",
 "name": "Zach Charbonnet",
@@ -32007,7 +32025,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4431545.png",
 "height": 71.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "28",
 "last": "Shipley",
 "name": "Will Shipley",
@@ -38165,7 +38185,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4683153.png",
 "height": 71.0,
-"injuries": [],
+"injuries": [
+"Out"
+],
 "jersey": "13",
 "last": "Bell",
 "name": "Skyler Bell",
@@ -38458,7 +38480,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4683553.png",
 "height": 78.0,
 "injuries": [
-"Questionable"
+"Out"
 ],
 "jersey": "94",
 "last": "Booker",
@@ -38571,7 +38593,9 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4684527.png",
 "height": 76.0,
-"injuries": [],
+"injuries": [
+"Out"
+],
 "jersey": "98",
 "last": "Sanders",
 "name": "T.J. Sanders",
@@ -40223,7 +40247,9 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4686540.png",
 "height": 72.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "48",
 "last": "Knight",
 "name": "Tyrice Knight",
@@ -44007,7 +44033,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4869533.png",
 "height": 77.0,
-"injuries": [],
+"injuries": [
+"Out"
+],
 "jersey": "74",
 "last": "Bowry",
 "name": "Jude Bowry",
@@ -44725,7 +44753,9 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4875381.png",
 "height": 75.0,
-"injuries": [],
+"injuries": [
+"Out"
+],
 "jersey": "96",
 "last": "van den Berg",
 "name": "Jordan van den Berg",
@@ -46433,7 +46463,9 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5076951.png",
 "height": 73.0,
-"injuries": [],
+"injuries": [
+"Out"
+],
 "jersey": "29",
 "last": "Kilgore",
 "name": "Jalon Kilgore",
@@ -47895,9 +47927,7 @@
 "group": "injuredReserveOrOut",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5150662.png",
 "height": 76.0,
-"injuries": [
-"Questionable"
-],
+"injuries": [],
 "jersey": "43",
 "last": "Large",
 "name": "Hayden Large",
