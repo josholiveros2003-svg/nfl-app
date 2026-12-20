@@ -245,7 +245,7 @@
     {
      "band": "70-80%",
      "games": 54,
-     "predicted": 74.4,
+     "predicted": 74.5,
      "actual": 74.1
     },
     {
@@ -260,7 +260,7 @@
    "games": 210,
    "correct": 137,
    "accuracy": 65.2,
-   "brier": 0.2158,
+   "brier": 0.2157,
    "calibration": [
     {
      "band": "50-60%",
@@ -277,7 +277,7 @@
     {
      "band": "70-80%",
      "games": 52,
-     "predicted": 75.1,
+     "predicted": 75.2,
      "actual": 67.3
     },
     {
@@ -337,13 +337,13 @@
  },
  "fittedWeights": {
   "home": 1.835,
-  "offense": 0.314,
+  "offense": 0.317,
   "defense": 0.086,
   "special": -0.044,
   "form": 0.089,
-  "adjusted": 0.242,
-  "lastSeason": 0.552,
-  "injuries": 1.113
+  "adjusted": 0.24,
+  "lastSeason": 0.551,
+  "injuries": 1.114
  },
  "fittedMarginSD": 12.4,
  "calibratedMarginSD": 10.75,
@@ -355,8 +355,8 @@
    "brier": 0.2167
   },
   "0.05": {
-   "accuracy": 65.9,
-   "brier": 0.2161
+   "accuracy": 65.5,
+   "brier": 0.216
   },
   "0.10": {
    "accuracy": 65.7,
@@ -367,7 +367,7 @@
    "brier": 0.2148
   },
   "0.20": {
-   "accuracy": 65.3,
+   "accuracy": 65.1,
    "brier": 0.2142
   },
   "0.25": {
@@ -384,7 +384,7 @@
   },
   "0.40": {
    "accuracy": 65.9,
-   "brier": 0.2122
+   "brier": 0.2121
   },
   "0.45": {
    "accuracy": 65.7,
