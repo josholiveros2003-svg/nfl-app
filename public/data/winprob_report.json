@@ -52,15 +52,15 @@
     },
     {
      "band": "70-80%",
-     "games": 106,
-     "predicted": 74.9,
-     "actual": 72.6
+     "games": 107,
+     "predicted": 75.0,
+     "actual": 72.9
     },
     {
      "band": "80-100%",
-     "games": 47,
-     "predicted": 84.5,
-     "actual": 87.2
+     "games": 46,
+     "predicted": 84.6,
+     "actual": 87.0
     }
    ]
   },
@@ -260,7 +260,7 @@
    "games": 221,
    "correct": 143,
    "accuracy": 64.7,
-   "brier": 0.2183,
+   "brier": 0.2184,
    "calibration": [
     {
      "band": "50-60%",
@@ -276,15 +276,15 @@
     },
     {
      "band": "70-80%",
-     "games": 52,
-     "predicted": 74.8,
-     "actual": 67.3
+     "games": 53,
+     "predicted": 74.9,
+     "actual": 67.9
     },
     {
      "band": "80-100%",
-     "games": 31,
-     "predicted": 84.4,
-     "actual": 90.3
+     "games": 30,
+     "predicted": 84.6,
+     "actual": 90.0
     }
    ]
   },
@@ -380,7 +380,7 @@
   },
   "0.35": {
    "accuracy": 65.2,
-   "brier": 0.2137
+   "brier": 0.2138
   },
   "0.40": {
    "accuracy": 65.2,
