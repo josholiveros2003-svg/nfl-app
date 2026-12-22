@@ -36,7 +36,7 @@
    "games": 493,
    "correct": 321,
    "accuracy": 65.1,
-   "brier": 0.2189,
+   "brier": 0.219,
    "calibration": [
     {
      "band": "50-60%",
@@ -53,7 +53,7 @@
     {
      "band": "70-80%",
      "games": 108,
-     "predicted": 74.9,
+     "predicted": 74.8,
      "actual": 73.1
     },
     {
@@ -148,7 +148,7 @@
    "games": 271,
    "correct": 179,
    "accuracy": 66.1,
-   "brier": 0.2174,
+   "brier": 0.2175,
    "calibration": [
     {
      "band": "50-60%",
@@ -260,7 +260,7 @@
    "games": 222,
    "correct": 142,
    "accuracy": 64.0,
-   "brier": 0.2207,
+   "brier": 0.2208,
    "calibration": [
     {
      "band": "50-60%",
@@ -271,13 +271,13 @@
     {
      "band": "60-70%",
      "games": 60,
-     "predicted": 64.3,
+     "predicted": 64.4,
      "actual": 61.7
     },
     {
      "band": "70-80%",
      "games": 54,
-     "predicted": 74.8,
+     "predicted": 74.7,
      "actual": 68.5
     },
     {
@@ -336,39 +336,39 @@
   }
  },
  "fittedWeights": {
-  "home": 1.81,
-  "offense": 0.306,
-  "defense": 0.069,
-  "special": -0.049,
-  "form": 0.125,
-  "adjusted": 0.214,
-  "lastSeason": 0.559,
-  "injuries": 1.006
+  "home": 1.814,
+  "offense": 0.305,
+  "defense": 0.068,
+  "special": -0.05,
+  "form": 0.124,
+  "adjusted": 0.215,
+  "lastSeason": 0.56,
+  "injuries": 1.005
  },
  "fittedMarginSD": 12.42,
  "calibratedMarginSD": 11.25,
  "fittedMarketWeight": 1.0,
- "marginSDForMarketWeight": 11.0,
+ "marginSDForMarketWeight": 11.25,
  "marketBlendCurve": {
   "0.00": {
    "accuracy": 65.1,
-   "brier": 0.2189
+   "brier": 0.219
   },
   "0.05": {
    "accuracy": 64.3,
-   "brier": 0.2182
+   "brier": 0.2183
   },
   "0.10": {
    "accuracy": 64.7,
-   "brier": 0.2176
+   "brier": 0.2177
   },
   "0.15": {
    "accuracy": 64.5,
-   "brier": 0.217
+   "brier": 0.2171
   },
   "0.20": {
    "accuracy": 64.1,
-   "brier": 0.2164
+   "brier": 0.2165
   },
   "0.25": {
    "accuracy": 64.3,
@@ -384,7 +384,7 @@
   },
   "0.40": {
    "accuracy": 65.1,
-   "brier": 0.2144
+   "brier": 0.2145
   },
   "0.45": {
    "accuracy": 65.3,
@@ -392,7 +392,7 @@
   },
   "0.50": {
    "accuracy": 65.9,
-   "brier": 0.2136
+   "brier": 0.2137
   },
   "0.55": {
    "accuracy": 65.9,
@@ -404,7 +404,7 @@
   },
   "0.65": {
    "accuracy": 65.5,
-   "brier": 0.2127
+   "brier": 0.2128
   },
   "0.70": {
    "accuracy": 65.5,
@@ -416,7 +416,7 @@
   },
   "0.80": {
    "accuracy": 65.9,
-   "brier": 0.2122
+   "brier": 0.2123
   },
   "0.85": {
    "accuracy": 66.1,
