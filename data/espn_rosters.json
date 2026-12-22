@@ -1071,6 +1071,9 @@
 "3917668": [
 "LAC"
 ],
+"3917792": [
+"ATL"
+],
 "3917797": [
 "CIN"
 ],
@@ -2745,6 +2748,9 @@
 "4362890": [
 "NE"
 ],
+"4362910": [
+"HOU"
+],
 "4362921": [
 "KC"
 ],
@@ -3287,6 +3293,9 @@
 ],
 "4427816": [
 "DAL"
+],
+"4427826": [
+"IND"
 ],
 "4427834": [
 "CIN"
@@ -5276,6 +5285,9 @@
 ],
 "4700136": [
 "NYJ"
+],
+"4700676": [
+"IND"
 ],
 "4700712": [
 "CIN"
@@ -12486,6 +12498,22 @@
 "weight": 200.0,
 "years": 8
 },
+"3916945": {
+"birth": "1997-01-12",
+"college": "Auburn",
+"first": "Darius",
+"group": "offense",
+"headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3916945.png",
+"height": 73.0,
+"injuries": [],
+"jersey": null,
+"last": "Slayton",
+"name": "Darius Slayton",
+"pos": "WR",
+"team": "MIN",
+"weight": 198.0,
+"years": 8
+},
 "3917016": {
 "birth": "1997-06-13",
 "college": "Tulsa",
@@ -16478,11 +16506,11 @@
 "birth": "1993-10-20",
 "college": "Albany State",
 "first": "Grover",
-"group": "defense",
+"group": "injuredReserveOrOut",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4058825.png",
 "height": 76.0,
 "injuries": [
-"Doubtful"
+"Injured Reserve"
 ],
 "jersey": "90",
 "last": "Stewart",
@@ -18749,7 +18777,9 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4242547.png",
 "height": 73.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "21",
 "last": "Adebo",
 "name": "Paulson Adebo",
@@ -19094,11 +19124,11 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4243371.png",
 "height": 72.0,
 "injuries": [],
-"jersey": "35",
+"jersey": null,
 "last": "Patterson",
 "name": "Riley Patterson",
 "pos": "PK",
-"team": "BAL",
+"team": "WAS",
 "weight": 190.0,
 "years": 6
 },
@@ -21829,7 +21859,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4360939.png",
 "height": 73.0,
-"injuries": [],
+"injuries": [
+"Out"
+],
 "jersey": "7",
 "last": "Bateman",
 "name": "Rashod Bateman",
@@ -43104,7 +43136,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4723086.png",
 "height": 78.0,
 "injuries": [
-"Doubtful"
+"Questionable"
 ],
 "jersey": "84",
 "last": "Loveland",
@@ -44046,11 +44078,11 @@
 "birth": "2005-03-01",
 "college": "Georgia",
 "first": "CJ",
-"group": "defense",
+"group": "injuredReserveOrOut",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4870598.png",
 "height": 72.0,
 "injuries": [
-"Doubtful"
+"Injured Reserve"
 ],
 "jersey": "53",
 "last": "Allen",
@@ -46017,9 +46049,7 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4912274.png",
 "height": 71.0,
-"injuries": [
-"Questionable"
-],
+"injuries": [],
 "jersey": "33",
 "last": "Vaki",
 "name": "Sione Vaki",
