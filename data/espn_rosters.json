@@ -15531,7 +15531,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4039505.png",
 "height": 73.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "44",
 "last": "Gilliam",
 "name": "Reggie Gilliam",
@@ -37393,7 +37395,9 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4612387.png",
 "height": 76.0,
-"injuries": [],
+"injuries": [
+"Doubtful"
+],
 "jersey": "91",
 "last": "Anudike-Uzomah",
 "name": "Felix Anudike-Uzomah",
