@@ -165,9 +165,6 @@
 "17427": [
 "CHI"
 ],
-"2094390": [
-"SEA"
-],
 "2312707": [
 "GB"
 ],
@@ -248,9 +245,6 @@
 ],
 "2578570": [
 "BAL"
-],
-"2579604": [
-"ARI"
 ],
 "2579621": [
 "LAC"
@@ -399,9 +393,6 @@
 "3042702": [
 "WAS"
 ],
-"3042717": [
-"BUF"
-],
 "3042738": [
 "BAL"
 ],
@@ -503,9 +494,6 @@
 ],
 "3051942": [
 "TB"
-],
-"3052059": [
-"WAS"
 ],
 "3052096": [
 "PHI"
@@ -612,9 +600,6 @@
 "3116165": [
 "TB"
 ],
-"3116175": [
-"BAL"
-],
 "3116177": [
 "NYJ"
 ],
@@ -713,9 +698,6 @@
 ],
 "3122840": [
 "CLE"
-],
-"3123052": [
-"PIT"
 ],
 "3123075": [
 "NYG"
@@ -1089,9 +1071,6 @@
 "3917668": [
 "LAC"
 ],
-"3917792": [
-"ATL"
-],
 "3917797": [
 "CIN"
 ],
@@ -1374,9 +1353,6 @@
 "4035791": [
 "JAX"
 ],
-"4035817": [
-"CLE"
-],
 "4035824": [
 "NYJ"
 ],
@@ -1421,12 +1397,6 @@
 ],
 "4036261": [
 "CHI"
-],
-"4036275": [
-"IND"
-],
-"4036335": [
-"DET"
 ],
 "4036378": [
 "GB"
@@ -1514,9 +1484,6 @@
 ],
 "4039050": [
 "BAL"
-],
-"4039057": [
-"DEN"
 ],
 "4039059": [
 "DEN"
@@ -1641,9 +1608,6 @@
 "4046528": [
 "MIA"
 ],
-"4046536": [
-"LA"
-],
 "4046537": [
 "MIN"
 ],
@@ -1703,9 +1667,6 @@
 ],
 "4076951": [
 "NO"
-],
-"4212909": [
-"CAR"
 ],
 "4218312": [
 "PHI"
@@ -2097,9 +2058,6 @@
 "4243331": [
 "TB"
 ],
-"4243332": [
-"JAX"
-],
 "4243371": [
 "WAS"
 ],
@@ -2123,9 +2081,6 @@
 ],
 "4243916": [
 "LV"
-],
-"4243923": [
-"IND"
 ],
 "4243956": [
 "HOU"
@@ -2195,9 +2150,6 @@
 ],
 "4248789": [
 "GB"
-],
-"4248899": [
-"PIT"
 ],
 "4248911": [
 "DAL"
@@ -2276,9 +2228,6 @@
 ],
 "4258206": [
 "GB"
-],
-"4258485": [
-"LA"
 ],
 "4258595": [
 "CHI"
@@ -2393,9 +2342,6 @@
 ],
 "4360189": [
 "HOU"
-],
-"4360203": [
-"CHI"
 ],
 "4360234": [
 "CIN"
@@ -2598,9 +2544,6 @@
 "4361496": [
 "KC"
 ],
-"4361508": [
-"MIN"
-],
 "4361510": [
 "ATL"
 ],
@@ -2645,9 +2588,6 @@
 ],
 "4361776": [
 "GB"
-],
-"4361777": [
-"NO"
 ],
 "4361788": [
 "DET"
@@ -2712,9 +2652,6 @@
 "4362139": [
 "BAL"
 ],
-"4362186": [
-"PHI"
-],
 "4362225": [
 "ARI"
 ],
@@ -2729,9 +2666,6 @@
 ],
 "4362249": [
 "GB"
-],
-"4362260": [
-"JAX"
 ],
 "4362294": [
 "LA"
@@ -2850,9 +2784,6 @@
 "4366349": [
 "BUF"
 ],
-"4366910": [
-"ARI"
-],
 "4366963": [
 "LV"
 ],
@@ -2955,9 +2886,6 @@
 "4372070": [
 "KC"
 ],
-"4372071": [
-"CLE"
-],
 "4372096": [
 "DAL"
 ],
@@ -2970,17 +2898,11 @@
 "4372459": [
 "DET"
 ],
-"4372463": [
-"CHI"
-],
 "4372505": [
 "TB"
 ],
 "4372518": [
 "CAR"
-],
-"4372519": [
-"DAL"
 ],
 "4372533": [
 "NO"
@@ -3047,9 +2969,6 @@
 ],
 "4374171": [
 "IND"
-],
-"4374187": [
-"LV"
 ],
 "4374269": [
 "LAC"
@@ -3158,9 +3077,6 @@
 ],
 "4426340": [
 "LV"
-],
-"4426347": [
-"GB"
 ],
 "4426348": [
 "WAS"
@@ -3290,9 +3206,6 @@
 ],
 "4426987": [
 "TEN"
-],
-"4426990": [
-"NO"
 ],
 "4427090": [
 "ATL"
@@ -3543,9 +3456,6 @@
 "4429035": [
 "DET"
 ],
-"4429036": [
-"MIA"
-],
 "4429040": [
 "NO"
 ],
@@ -3636,9 +3546,6 @@
 "4429435": [
 "MIA"
 ],
-"4429466": [
-"GB"
-],
 "4429490": [
 "PIT"
 ],
@@ -3698,9 +3605,6 @@
 ],
 "4429835": [
 "SEA"
-],
-"4429939": [
-"HOU"
 ],
 "4429946": [
 "CIN"
@@ -3854,9 +3758,6 @@
 ],
 "4431142": [
 "KC"
-],
-"4431145": [
-"SEA"
 ],
 "4431194": [
 "ATL"
@@ -4032,9 +3933,6 @@
 "4432525": [
 "SEA"
 ],
-"4432545": [
-"DET"
-],
 "4432571": [
 "LAC"
 ],
@@ -4109,9 +4007,6 @@
 ],
 "4433889": [
 "LV"
-],
-"4433904": [
-"BAL"
 ],
 "4433914": [
 "LAC"
@@ -4863,9 +4758,6 @@
 "4685030": [
 "WAS"
 ],
-"4685110": [
-"DAL"
-],
 "4685116": [
 "MIA"
 ],
@@ -5288,9 +5180,6 @@
 ],
 "4695404": [
 "NYJ"
-],
-"4695607": [
-"MIA"
 ],
 "4695609": [
 "MIN"
@@ -6189,9 +6078,6 @@
 "5164879": [
 "MIA"
 ],
-"5165139": [
-"PHI"
-],
 "5192448": [
 "PIT"
 ],
@@ -6941,7 +6827,9 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/16734.png",
 "height": 77.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "90",
 "last": "Clowney",
 "name": "Jadeveon Clowney",
@@ -8795,9 +8683,7 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3045463.png",
 "height": 72.0,
-"injuries": [
-"Suspension"
-],
+"injuries": [],
 "jersey": "36",
 "last": "Clark",
 "name": "Chuck Clark",
@@ -13777,9 +13663,7 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4033812.png",
 "height": 73.0,
-"injuries": [
-"Out"
-],
+"injuries": [],
 "jersey": "35",
 "last": "Hansen",
 "name": "Jake Hansen",
@@ -19377,7 +19261,9 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4243956.png",
 "height": 73.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "6",
 "last": "Blankenship",
 "name": "Reed Blankenship",
@@ -22339,7 +22225,9 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4361366.png",
 "height": 74.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "72",
 "last": "Togiai",
 "name": "Tommy Togiai",
@@ -24137,7 +24025,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4366031.png",
 "height": 70.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "1",
 "last": "Dell",
 "name": "Tank Dell",
@@ -26675,7 +26565,9 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4426434.png",
 "height": 73.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "24",
 "last": "Stingley Jr.",
 "name": "Derek Stingley Jr.",
@@ -39883,7 +39775,9 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685724.png",
 "height": 76.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "51",
 "last": "Anderson Jr.",
 "name": "Will Anderson Jr.",
@@ -40181,7 +40075,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4686422.png",
 "height": 75.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "19",
 "last": "Hutchinson",
 "name": "Xavier Hutchinson",
