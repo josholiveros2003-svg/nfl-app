@@ -3054,6 +3054,9 @@
 "4411189": [
 "LAC"
 ],
+"4421446": [
+"TB"
+],
 "4422336": [
 "GB"
 ],
@@ -3221,6 +3224,9 @@
 ],
 "4427132": [
 "CAR"
+],
+"4427140": [
+"TB"
 ],
 "4427170": [
 "PIT"
@@ -11106,7 +11112,9 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3134362.png",
 "height": 76.0,
-"injuries": [],
+"injuries": [
+"Injured Reserve"
+],
 "jersey": "50",
 "last": "Vea",
 "name": "Vita Vea",
@@ -17309,7 +17317,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4240589.png",
 "height": 77.0,
 "injuries": [
-"Questionable"
+"Injured Reserve"
 ],
 "jersey": "78",
 "last": "Wirfs",
@@ -18493,7 +18501,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4242355.png",
 "height": 77.0,
 "injuries": [
-"Questionable"
+"Out"
 ],
 "jersey": "87",
 "last": "Ferguson",
@@ -33713,7 +33721,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4567123.png",
 "height": 75.0,
 "injuries": [
-"Questionable"
+"Out"
 ],
 "jersey": "94",
 "last": "Young",
@@ -43543,7 +43551,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4819257.png",
 "height": 77.0,
 "injuries": [
-"Questionable"
+"Doubtful"
 ],
 "jersey": "71",
 "last": "Savaiinaea",
@@ -47647,7 +47655,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5097554.png",
 "height": 70.0,
 "injuries": [
-"Out"
+"Injured Reserve"
 ],
 "jersey": "19",
 "last": "Johnson",
