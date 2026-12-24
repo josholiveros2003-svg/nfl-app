@@ -888,9 +888,6 @@
 "3859006": [
 "MIA"
 ],
-"3863182": [
-"IND"
-],
 "3863820": [
 "JAX"
 ],
@@ -7607,7 +7604,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2612151.png",
 "height": 74.0,
 "injuries": [
-"Questionable"
+"Out"
 ],
 "jersey": "49",
 "last": "Singleton",
@@ -11328,9 +11325,7 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3672833.png",
 "height": 76.0,
-"injuries": [
-"Questionable"
-],
+"injuries": [],
 "jersey": "63",
 "last": "Lindstrom",
 "name": "Chris Lindstrom",
@@ -12788,9 +12783,7 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3917914.png",
 "height": 68.0,
-"injuries": [
-"Questionable"
-],
+"injuries": [],
 "jersey": "14",
 "last": "Zaccheaus",
 "name": "Olamide Zaccheaus",
@@ -13321,7 +13314,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3929865.png",
 "height": 77.0,
 "injuries": [
-"Questionable"
+"Out"
 ],
 "jersey": "90",
 "last": "Omenihu",
@@ -17392,7 +17385,9 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4240596.png",
 "height": 73.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "26",
 "last": "Henderson",
 "name": "C.J. Henderson",
@@ -17705,7 +17700,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4240900.png",
 "height": 74.0,
 "injuries": [
-"Questionable"
+"Out"
 ],
 "jersey": "47",
 "last": "Johnson",
@@ -18629,7 +18624,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4242402.png",
 "height": 71.0,
 "injuries": [
-"Doubtful"
+"Out"
 ],
 "jersey": "22",
 "last": "Hicks",
@@ -21433,7 +21428,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4360378.png",
 "height": 72.0,
 "injuries": [
-"Doubtful"
+"Out"
 ],
 "jersey": "20",
 "last": "Martin",
@@ -22115,7 +22110,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4361093.png",
 "height": 71.0,
 "injuries": [
-"Doubtful"
+"Out"
 ],
 "jersey": "6",
 "last": "Gordon",
@@ -22640,7 +22635,9 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4361510.png",
 "height": 76.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "99",
 "last": "Thomas",
 "name": "Cameron Thomas",
@@ -26219,7 +26216,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4401811.png",
 "height": 73.0,
 "injuries": [
-"Questionable"
+"Out"
 ],
 "jersey": "29",
 "last": "Dugger",
@@ -29144,9 +29141,7 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429014.png",
 "height": 78.0,
-"injuries": [
-"Questionable"
-],
+"injuries": [],
 "jersey": "95",
 "last": "Dexter Sr.",
 "name": "Gervon Dexter Sr.",
@@ -29343,7 +29338,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429067.png",
 "height": 69.0,
 "injuries": [
-"Questionable"
+"Out"
 ],
 "jersey": "20",
 "last": "Phillips III",
@@ -33909,7 +33904,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4567156.png",
 "height": 74.0,
 "injuries": [
-"Doubtful"
+"Out"
 ],
 "jersey": "13",
 "last": "Burks",
@@ -38145,7 +38140,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4682909.png",
 "height": 70.0,
 "injuries": [
-"Questionable"
+"Out"
 ],
 "jersey": "27",
 "last": "Walley",
