@@ -615,6 +615,9 @@
 "3116370": [
 "CIN"
 ],
+"3116385": [
+"SEA"
+],
 "3116389": [
 "CIN"
 ],
@@ -6544,7 +6547,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/15168.png",
 "height": 73.0,
-"injuries": [],
+"injuries": [
+"Out"
+],
 "jersey": "11",
 "last": "Keenum",
 "name": "Case Keenum",
@@ -14169,7 +14174,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4035270.png",
 "height": 79.0,
 "injuries": [
-"Out"
+"Questionable"
 ],
 "jersey": "77",
 "last": "Cochran",
@@ -19136,7 +19141,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4243315.png",
 "height": 71.0,
-"injuries": [],
+"injuries": [
+"Out"
+],
 "jersey": "36",
 "last": "Ahmed",
 "name": "Salvon Ahmed",
@@ -21936,7 +21943,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4360887.png",
 "height": 76.0,
-"injuries": [],
+"injuries": [
+"Out"
+],
 "jersey": "67",
 "last": "Jennings",
 "name": "Donovan Jennings",
@@ -23016,7 +23025,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4361904.png",
 "height": 78.0,
-"injuries": [],
+"injuries": [
+"Out"
+],
 "jersey": "79",
 "last": "Glover",
 "name": "Travis Glover",
@@ -29578,9 +29589,7 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429136.png",
 "height": 77.0,
-"injuries": [
-"Questionable"
-],
+"injuries": [],
 "jersey": "91",
 "last": "Brinson",
 "name": "Warren Brinson",
@@ -34918,7 +34927,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4569661.png",
 "height": 76.0,
-"injuries": [],
+"injuries": [
+"Out"
+],
 "jersey": "52",
 "last": "Burton",
 "name": "Jager Burton",
@@ -43734,7 +43745,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4819231.png",
 "height": 73.0,
-"injuries": [],
+"injuries": [
+"Out"
+],
 "jersey": "26",
 "last": "Johnson",
 "name": "Kaleb Johnson",
@@ -44980,7 +44993,9 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4875381.png",
 "height": 75.0,
-"injuries": [],
+"injuries": [
+"Out"
+],
 "jersey": "96",
 "last": "van den Berg",
 "name": "Jordan van den Berg",
