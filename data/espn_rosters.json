@@ -9034,7 +9034,7 @@
 "birth": "1995-03-21",
 "college": "Vanderbilt",
 "first": "Oren",
-"group": "injuredReserveOrOut",
+"group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3051746.png",
 "height": 75.0,
 "injuries": [
@@ -12109,7 +12109,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3915416.png",
 "height": 72.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "2",
 "last": "Moore",
 "name": "DJ Moore",
@@ -12604,7 +12606,7 @@
 "birth": "1997-09-21",
 "college": "App State",
 "first": "Akeem",
-"group": "injuredReserveOrOut",
+"group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3917142.png",
 "height": 74.0,
 "injuries": [],
@@ -16984,7 +16986,7 @@
 "birth": "1999-05-08",
 "college": "Kansas State",
 "first": "Russ",
-"group": "practiceSquad",
+"group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4240071.png",
 "height": 70.0,
 "injuries": [],
@@ -26157,7 +26159,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4385690.png",
 "height": 75.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "86",
 "last": "Kincaid",
 "name": "Dalton Kincaid",
@@ -26236,7 +26240,7 @@
 "birth": "1996-03-22",
 "college": "Lenoir Rhyne",
 "first": "Kyle",
-"group": "defense",
+"group": "injuredReserveOrOut",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4401811.png",
 "height": 73.0,
 "injuries": [
@@ -26828,7 +26832,7 @@
 "birth": "2000-10-30",
 "college": "Notre Dame",
 "first": "Isaiah",
-"group": "practiceSquad",
+"group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4426457.png",
 "height": 77.0,
 "injuries": [],
@@ -28248,22 +28252,6 @@
 "weight": 189.0,
 "years": 3
 },
-"4428223": {
-"birth": "2001-05-30",
-"college": "TCU",
-"first": "Mark",
-"group": "practiceSquad",
-"headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4428223.png",
-"height": 72.0,
-"injuries": [],
-"jersey": "34",
-"last": "Perry",
-"name": "Mark Perry",
-"pos": "S",
-"team": "SEA",
-"weight": 213.0,
-"years": 1
-},
 "4428232": {
 "birth": "2001-06-02",
 "college": "Troy",
@@ -29130,7 +29118,7 @@
 "birth": "2002-02-10",
 "college": "Georgia",
 "first": "Kendall",
-"group": "practiceSquad",
+"group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429012.png",
 "height": 73.0,
 "injuries": [],
