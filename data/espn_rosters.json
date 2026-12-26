@@ -249,6 +249,9 @@
 "2578570": [
 "BAL"
 ],
+"2579604": [
+"ARI"
+],
 "2579621": [
 "LAC"
 ],
@@ -294,6 +297,9 @@
 "2972342": [
 "LV"
 ],
+"2972515": [
+"PIT"
+],
 "2973014": [
 "ATL"
 ],
@@ -335,6 +341,9 @@
 ],
 "2977680": [
 "MIA"
+],
+"2977740": [
+"KC"
 ],
 "2978247": [
 "ARI"
@@ -395,9 +404,6 @@
 ],
 "3042702": [
 "WAS"
-],
-"3042717": [
-"BUF"
 ],
 "3042738": [
 "BAL"
@@ -501,6 +507,9 @@
 "3051942": [
 "TB"
 ],
+"3052059": [
+"WAS"
+],
 "3052096": [
 "PHI"
 ],
@@ -594,6 +603,9 @@
 "3115485": [
 "CLE"
 ],
+"3115914": [
+"MIN"
+],
 "3115922": [
 "WAS"
 ],
@@ -606,6 +618,9 @@
 "3116165": [
 "TB"
 ],
+"3116175": [
+"BAL"
+],
 "3116177": [
 "NYJ"
 ],
@@ -617,9 +632,6 @@
 ],
 "3116370": [
 "CIN"
-],
-"3116385": [
-"SEA"
 ],
 "3116389": [
 "CIN"
@@ -1266,9 +1278,6 @@
 "4034949": [
 "SF"
 ],
-"4034953": [
-"CHI"
-],
 "4034961": [
 "ATL"
 ],
@@ -1310,6 +1319,9 @@
 ],
 "4035462": [
 "CAR"
+],
+"4035463": [
+"BAL"
 ],
 "4035479": [
 "BAL"
@@ -1905,9 +1917,6 @@
 "4241464": [
 "SF"
 ],
-"4241468": [
-"BUF"
-],
 "4241470": [
 "GB"
 ],
@@ -2055,6 +2064,9 @@
 "4242975": [
 "CAR"
 ],
+"4242996": [
+"NE"
+],
 "4243003": [
 "LA"
 ],
@@ -2087,6 +2099,9 @@
 ],
 "4243331": [
 "TB"
+],
+"4243332": [
+"JAX"
 ],
 "4243371": [
 "WAS"
@@ -2394,6 +2409,9 @@
 "4360290": [
 "SF"
 ],
+"4360308": [
+"PIT"
+],
 "4360310": [
 "JAX"
 ],
@@ -2621,6 +2639,9 @@
 ],
 "4361776": [
 "GB"
+],
+"4361777": [
+"NO"
 ],
 "4361788": [
 "DET"
@@ -3024,6 +3045,9 @@
 "4379399": [
 "BUF"
 ],
+"4379409": [
+"LV"
+],
 "4379416": [
 "LV"
 ],
@@ -3252,8 +3276,14 @@
 "4426948": [
 "WAS"
 ],
+"4426981": [
+"JAX"
+],
 "4426987": [
 "TEN"
+],
+"4426990": [
+"NO"
 ],
 "4427090": [
 "ATL"
@@ -3513,8 +3543,14 @@
 "4429035": [
 "DET"
 ],
+"4429036": [
+"MIA"
+],
 "4429040": [
 "NO"
+],
+"4429053": [
+"MIA"
 ],
 "4429058": [
 "TEN"
@@ -4065,6 +4101,9 @@
 "4432804": [
 "CHI"
 ],
+"4433830": [
+"LAC"
+],
 "4433887": [
 "BAL"
 ],
@@ -4419,6 +4458,9 @@
 "4573699": [
 "BUF"
 ],
+"4574008": [
+"MIN"
+],
 "4574105": [
 "LAC"
 ],
@@ -4770,6 +4812,9 @@
 "4683153": [
 "BUF"
 ],
+"4683155": [
+"SF"
+],
 "4683188": [
 "BAL"
 ],
@@ -4869,6 +4914,9 @@
 "4685266": [
 "DAL"
 ],
+"4685272": [
+"LAC"
+],
 "4685278": [
 "CHI"
 ],
@@ -4877,6 +4925,9 @@
 ],
 "4685298": [
 "NE"
+],
+"4685305": [
+"LV"
 ],
 "4685307": [
 "MIA"
@@ -5208,6 +5259,9 @@
 "4692680": [
 "SF"
 ],
+"4692796": [
+"WAS"
+],
 "4692835": [
 "ARI"
 ],
@@ -5259,6 +5313,9 @@
 "4695404": [
 "NYJ"
 ],
+"4695607": [
+"MIA"
+],
 "4695609": [
 "MIN"
 ],
@@ -5285,6 +5342,9 @@
 ],
 "4696051": [
 "SF"
+],
+"4696062": [
+"ATL"
 ],
 "4696203": [
 "PHI"
@@ -5742,6 +5802,9 @@
 "4877034": [
 "TEN"
 ],
+"4877203": [
+"BAL"
+],
 "4877357": [
 "LA"
 ],
@@ -5798,6 +5861,9 @@
 ],
 "4880281": [
 "NO"
+],
+"4880312": [
+"KC"
 ],
 "4880346": [
 "MIA"
@@ -7238,9 +7304,7 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2531358.png",
 "height": 78.0,
-"injuries": [
-"Questionable"
-],
+"injuries": [],
 "jersey": "85",
 "last": "Manhertz",
 "name": "Chris Manhertz",
@@ -7643,7 +7707,7 @@
 "birth": "1993-01-05",
 "college": "Miami",
 "first": "Phillip",
-"group": "practiceSquad",
+"group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2579604.png",
 "height": 70.0,
 "injuries": [],
@@ -7909,7 +7973,7 @@
 "birth": "1993-11-21",
 "college": "Central Michigan",
 "first": "Cooper",
-"group": "practiceSquad",
+"group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2972515.png",
 "height": 75.0,
 "injuries": [],
@@ -8171,7 +8235,7 @@
 "birth": "1993-11-06",
 "college": "Oklahoma State",
 "first": "Emmanuel",
-"group": "practiceSquad",
+"group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2977740.png",
 "height": 76.0,
 "injuries": [],
@@ -8543,7 +8607,7 @@
 "birth": "1995-01-16",
 "college": "LSU",
 "first": "Tre'Davious",
-"group": "defense",
+"group": "practiceSquad",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3042717.png",
 "height": 71.0,
 "injuries": [],
@@ -9056,9 +9120,7 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3051746.png",
 "height": 75.0,
-"injuries": [
-"Questionable"
-],
+"injuries": [],
 "jersey": "42",
 "last": "Burks",
 "name": "Oren Burks",
@@ -9153,7 +9215,7 @@
 "birth": "1994-01-13",
 "college": "Washington State",
 "first": "Daniel",
-"group": "practiceSquad",
+"group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3052059.png",
 "height": 75.0,
 "injuries": [],
@@ -9336,9 +9398,7 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3054840.png",
 "height": 75.0,
-"injuries": [
-"Questionable"
-],
+"injuries": [],
 "jersey": "93",
 "last": "Allen",
 "name": "Jonathan Allen",
@@ -9823,7 +9883,7 @@
 "birth": "1996-02-09",
 "college": "Penn State",
 "first": "Amani",
-"group": "practiceSquad",
+"group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3116175.png",
 "height": 74.0,
 "injuries": [],
@@ -12773,7 +12833,7 @@
 "birth": "1997-05-27",
 "college": "Duke",
 "first": "Daniel",
-"group": "practiceSquad",
+"group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3917792.png",
 "height": 77.0,
 "injuries": [],
@@ -12885,11 +12945,11 @@
 "birth": "1996-12-05",
 "college": "Wyoming",
 "first": "Andrew",
-"group": "injuredReserveOrOut",
+"group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3918331.png",
 "height": 72.0,
 "injuries": [
-"Injured Reserve"
+"Questionable"
 ],
 "jersey": "28",
 "last": "Wingard",
@@ -13389,7 +13449,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3929936.png",
 "height": 76.0,
 "injuries": [
-"Questionable"
+"Out"
 ],
 "jersey": "76",
 "last": "Runyan",
@@ -13555,11 +13615,11 @@
 "birth": "1997-06-19",
 "college": "Central Michigan",
 "first": "Sean",
-"group": "defense",
+"group": "injuredReserveOrOut",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3932886.png",
 "height": 72.0,
 "injuries": [
-"Out"
+"Injured Reserve"
 ],
 "jersey": "27",
 "last": "Murphy-Bunting",
@@ -13995,7 +14055,7 @@
 "birth": "1997-12-20",
 "college": "Florida",
 "first": "C.J.",
-"group": "defense",
+"group": "practiceSquad",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4034953.png",
 "height": 71.0,
 "injuries": [],
@@ -14287,7 +14347,7 @@
 "birth": "1997-07-25",
 "college": "Clemson",
 "first": "K'Von",
-"group": "practiceSquad",
+"group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4035463.png",
 "height": 71.0,
 "injuries": [],
@@ -15460,7 +15520,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4039034.png",
 "height": 72.0,
-"injuries": [],
+"injuries": [
+"Out"
+],
 "jersey": "4",
 "last": "Buechele",
 "name": "Shane Buechele",
@@ -15665,11 +15727,11 @@
 "birth": "1997-08-20",
 "college": "Toledo",
 "first": "Reggie",
-"group": "offense",
+"group": "injuredReserveOrOut",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4039505.png",
 "height": 73.0,
 "injuries": [
-"Out"
+"Injured Reserve"
 ],
 "jersey": "44",
 "last": "Gilliam",
@@ -15801,7 +15863,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4040655.png",
 "height": 71.0,
 "injuries": [
-"Questionable"
+"Out"
 ],
 "jersey": "17",
 "last": "Mooney",
@@ -16729,7 +16791,7 @@
 "birth": "1995-01-15",
 "college": "East Central",
 "first": "David",
-"group": "practiceSquad",
+"group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4212909.png",
 "height": 72.0,
 "injuries": [],
@@ -18049,7 +18111,7 @@
 "birth": "1998-04-26",
 "college": "Alabama",
 "first": "Phidarian",
-"group": "defense",
+"group": "practiceSquad",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4241468.png",
 "height": 76.0,
 "injuries": [],
@@ -18911,7 +18973,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4242547.png",
 "height": 73.0,
 "injuries": [
-"Questionable"
+"Out"
 ],
 "jersey": "21",
 "last": "Adebo",
@@ -19025,7 +19087,7 @@
 "birth": "1999-04-13",
 "college": "Fresno State",
 "first": "Arron",
-"group": "practiceSquad",
+"group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4242996.png",
 "height": 75.0,
 "injuries": [],
@@ -19237,7 +19299,7 @@
 "birth": "1999-05-03",
 "college": "Washington",
 "first": "Keith",
-"group": "practiceSquad",
+"group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4243332.png",
 "height": 75.0,
 "injuries": [],
@@ -20441,7 +20503,7 @@
 "birth": "1999-02-02",
 "college": "Army",
 "first": "Jon",
-"group": "defense",
+"group": "practiceSquad",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4258485.png",
 "height": 72.0,
 "injuries": [],
@@ -21389,7 +21451,7 @@
 "birth": "1999-01-27",
 "college": "Clemson",
 "first": "KJ",
-"group": "practiceSquad",
+"group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4360308.png",
 "height": 76.0,
 "injuries": [],
@@ -22929,7 +22991,7 @@
 "birth": "1999-09-18",
 "college": "Georgia",
 "first": "Zamir",
-"group": "practiceSquad",
+"group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4361777.png",
 "height": 72.0,
 "injuries": [],
@@ -23373,7 +23435,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4362238.png",
 "height": 70.0,
 "injuries": [
-"Questionable"
+"Out"
 ],
 "jersey": "30",
 "last": "Brown",
@@ -23583,7 +23645,7 @@
 "birth": "1999-06-22",
 "college": "Miami",
 "first": "Will",
-"group": "injuredReserveOrOut",
+"group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4362523.png",
 "height": 76.0,
 "injuries": [
@@ -25585,7 +25647,7 @@
 "birth": "1998-02-21",
 "college": "Hawai'i",
 "first": "Kohl",
-"group": "practiceSquad",
+"group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4373951.png",
 "height": 78.0,
 "injuries": [],
@@ -25867,7 +25929,7 @@
 "birth": "2000-06-16",
 "college": "Georgia",
 "first": "Azeez",
-"group": "practiceSquad",
+"group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4379409.png",
 "height": 75.0,
 "injuries": [],
@@ -26364,9 +26426,7 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4426326.png",
 "height": 77.0,
-"injuries": [
-"Questionable"
-],
+"injuries": [],
 "jersey": "5",
 "last": "Thibodeaux",
 "name": "Kayvon Thibodeaux",
@@ -27461,7 +27521,7 @@
 "birth": "2001-05-03",
 "college": "Fresno State",
 "first": "Jalen",
-"group": "practiceSquad",
+"group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4426990.png",
 "height": 72.0,
 "injuries": [],
@@ -27557,7 +27617,7 @@
 "birth": "2000-10-31",
 "college": "NC State",
 "first": "Ikem",
-"group": "injuredReserveOrOut",
+"group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4427132.png",
 "height": 76.0,
 "injuries": [
@@ -28329,7 +28389,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4428328.png",
 "height": 74.0,
 "injuries": [
-"Questionable"
+"Out"
 ],
 "jersey": "2",
 "last": "Banks",
@@ -29283,7 +29343,7 @@
 "birth": "2002-05-22",
 "college": "LSU",
 "first": "Major",
-"group": "practiceSquad",
+"group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429036.png",
 "height": 74.0,
 "injuries": [],
@@ -29315,7 +29375,7 @@
 "birth": "2001-09-09",
 "college": "Northwestern",
 "first": "AJ",
-"group": "practiceSquad",
+"group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429053.png",
 "height": 70.0,
 "injuries": [],
@@ -29648,9 +29708,7 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429164.png",
 "height": 74.0,
-"injuries": [
-"Questionable"
-],
+"injuries": [],
 "jersey": "51",
 "last": "Herbig",
 "name": "Nick Herbig",
@@ -30035,11 +30093,11 @@
 "birth": "2000-09-27",
 "college": "Mississippi State",
 "first": "Martin",
-"group": "defense",
+"group": "injuredReserveOrOut",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429568.png",
 "height": 74.0,
 "injuries": [
-"Out"
+"Injured Reserve"
 ],
 "jersey": "22",
 "last": "Emerson Jr.",
@@ -30135,7 +30193,7 @@
 "birth": "2000-11-10",
 "college": "Iowa",
 "first": "Tyler",
-"group": "injuredReserveOrOut",
+"group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429676.png",
 "height": 69.0,
 "injuries": [
@@ -31351,7 +31409,7 @@
 "birth": "2001-12-12",
 "college": "Missouri",
 "first": "Johnny",
-"group": "defense",
+"group": "practiceSquad",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4430973.png",
 "height": 75.0,
 "injuries": [],
@@ -35178,7 +35236,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4570577.png",
 "height": 78.0,
-"injuries": [],
+"injuries": [
+"Out"
+],
 "jersey": "73",
 "last": "Morris",
 "name": "Wanya Morris",
@@ -38389,11 +38449,11 @@
 "birth": "2003-07-28",
 "college": "Marshall",
 "first": "Mike",
-"group": "defense",
+"group": "injuredReserveOrOut",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4683188.png",
 "height": 75.0,
 "injuries": [
-"Out"
+"Injured Reserve"
 ],
 "jersey": "15",
 "last": "Green",
@@ -39171,7 +39231,7 @@
 "birth": "2004-08-27",
 "college": "NC State",
 "first": "Brandon",
-"group": "practiceSquad",
+"group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685305.png",
 "height": 76.0,
 "injuries": [],
@@ -40952,7 +41012,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4689117.png",
 "height": 77.0,
-"injuries": [],
+"injuries": [
+"Out"
+],
 "jersey": "62",
 "last": "Parker II",
 "name": "Brian Parker II",
@@ -40997,7 +41059,7 @@
 "birth": "2002-09-04",
 "college": "Kansas",
 "first": "Tommy",
-"group": "practiceSquad",
+"group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4689364.png",
 "height": 75.0,
 "injuries": [],
@@ -41977,7 +42039,7 @@
 "birth": "2001-02-27",
 "college": "Utah",
 "first": "Junior",
-"group": "practiceSquad",
+"group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4695607.png",
 "height": 75.0,
 "injuries": [],
@@ -42177,7 +42239,7 @@
 "birth": "2001-04-02",
 "college": "Ole Miss",
 "first": "Antwane",
-"group": "practiceSquad",
+"group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4696062.png",
 "height": 72.0,
 "injuries": [],
@@ -42232,7 +42294,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4696488.png",
 "height": 78.0,
-"injuries": [],
+"injuries": [
+"Out"
+],
 "jersey": "64",
 "last": "Kilty",
 "name": "Easton Kilty",
@@ -42646,7 +42710,9 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4700676.png",
 "height": 77.0,
-"injuries": [],
+"injuries": [
+"Out"
+],
 "jersey": "99",
 "last": "Ravenell",
 "name": "C.J. Ravenell",
@@ -43625,7 +43691,7 @@
 "birth": "2004-05-06",
 "college": "Georgia Southern",
 "first": "Camden",
-"group": "offense",
+"group": "injuredReserveOrOut",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4808759.png",
 "height": 74.0,
 "injuries": [
@@ -45285,7 +45351,7 @@
 "birth": "2003-01-03",
 "college": "South Carolina",
 "first": "Gage",
-"group": "practiceSquad",
+"group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4877203.png",
 "height": 68.0,
 "injuries": [],
@@ -45519,11 +45585,11 @@
 "birth": "2003-05-05",
 "college": "Texas",
 "first": "Trey",
-"group": "injuredReserveOrOut",
+"group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4879212.png",
 "height": 74.0,
 "injuries": [
-"Injured Reserve"
+"Questionable"
 ],
 "jersey": "17",
 "last": "Moore",
@@ -45590,7 +45656,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4879478.png",
 "height": 75.0,
-"injuries": [],
+"injuries": [
+"Out"
+],
 "jersey": "69",
 "last": "Bayer",
 "name": "Jacob Bayer",
@@ -45763,7 +45831,7 @@
 "birth": "2002-09-11",
 "college": "UL Monroe",
 "first": "D'Arco",
-"group": "practiceSquad",
+"group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4880312.png",
 "height": 73.0,
 "injuries": [],
@@ -46337,7 +46405,7 @@
 "birth": "2003-09-24",
 "college": "Buffalo",
 "first": "Red",
-"group": "defense",
+"group": "practiceSquad",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4912190.png",
 "height": 73.0,
 "injuries": [],
@@ -46930,7 +46998,9 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5081542.png",
 "height": 72.0,
-"injuries": [],
+"injuries": [
+"Out"
+],
 "jersey": "96",
 "last": "Robinson",
 "name": "Landon Robinson",
@@ -47721,7 +47791,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5092508.png",
 "height": 75.0,
 "injuries": [
-"Questionable"
+"Out"
 ],
 "jersey": "86",
 "last": "Young",
@@ -47901,7 +47971,7 @@
 "birth": "2001-07-03",
 "college": "John Carroll",
 "first": "Tyren",
-"group": "practiceSquad",
+"group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5103197.png",
 "height": 71.0,
 "injuries": [],
@@ -48072,7 +48142,9 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5144894.png",
 "height": 75.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "53",
 "last": "Nowaske",
 "name": "Trevor Nowaske",
