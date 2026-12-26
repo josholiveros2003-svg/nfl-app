@@ -165,9 +165,6 @@
 "17427": [
 "CHI"
 ],
-"2094390": [
-"SEA"
-],
 "2312707": [
 "GB"
 ],
@@ -1836,9 +1833,6 @@
 "4240703": [
 "CAR"
 ],
-"4240706": [
-"GB"
-],
 "4240707": [
 "CLE"
 ],
@@ -2274,9 +2268,6 @@
 "4258206": [
 "GB"
 ],
-"4258485": [
-"LA"
-],
 "4258595": [
 "CHI"
 ],
@@ -2384,9 +2375,6 @@
 ],
 "4360189": [
 "HOU"
-],
-"4360203": [
-"CHI"
 ],
 "4360234": [
 "CIN"
@@ -3842,9 +3830,6 @@
 ],
 "4430968": [
 "LAC"
-],
-"4430973": [
-"DEN"
 ],
 "4431005": [
 "ATL"
@@ -5952,9 +5937,6 @@
 "4912185": [
 "JAX"
 ],
-"4912190": [
-"DEN"
-],
 "4912218": [
 "KC"
 ],
@@ -7203,7 +7185,7 @@
 "birth": "2004-07-22",
 "college": "Arizona",
 "first": "Michael",
-"group": "defense",
+"group": "practiceSquad",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2094390.png",
 "height": 71.0,
 "injuries": [],
@@ -9963,7 +9945,7 @@
 "birth": "1996-07-24",
 "college": "Oklahoma",
 "first": "Joe",
-"group": "offense",
+"group": "practiceSquad",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3116385.png",
 "height": 73.0,
 "injuries": [],
@@ -17647,7 +17629,7 @@
 "birth": "1999-06-30",
 "college": "Pittsburgh",
 "first": "Jason",
-"group": "defense",
+"group": "practiceSquad",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4240706.png",
 "height": 72.0,
 "injuries": [],
@@ -19335,7 +19317,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4243375.png",
 "height": 75.0,
 "injuries": [
-"Questionable"
+"Doubtful"
 ],
 "jersey": "64",
 "last": "Parham",
@@ -21621,7 +21603,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4360438.png",
 "height": 72.0,
 "injuries": [
-"Questionable"
+"Out"
 ],
 "jersey": null,
 "last": "Aiyuk",
@@ -31362,7 +31344,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4430957.png",
 "height": 76.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "60",
 "last": "Bortolini",
 "name": "Tanor Bortolini",
