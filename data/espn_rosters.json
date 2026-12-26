@@ -1365,6 +1365,9 @@
 "4035791": [
 "JAX"
 ],
+"4035817": [
+"CLE"
+],
 "4035824": [
 "NYJ"
 ],
@@ -1679,6 +1682,9 @@
 ],
 "4076951": [
 "NO"
+],
+"4212909": [
+"CAR"
 ],
 "4218312": [
 "PHI"
@@ -2982,6 +2988,9 @@
 "4373825": [
 "DET"
 ],
+"4373951": [
+"NYJ"
+],
 "4373956": [
 "TEN"
 ],
@@ -3539,6 +3548,9 @@
 ],
 "4429110": [
 "CAR"
+],
+"4429121": [
+"TEN"
 ],
 "4429136": [
 "GB"
@@ -4749,6 +4761,9 @@
 "4683111": [
 "WAS"
 ],
+"4683129": [
+"CLE"
+],
 "4683151": [
 "IND"
 ],
@@ -5114,6 +5129,9 @@
 ],
 "4689333": [
 "DET"
+],
+"4689364": [
+"DAL"
 ],
 "4689651": [
 "PHI"
@@ -6068,6 +6086,9 @@
 ],
 "5099542": [
 "ARI"
+],
+"5103197": [
+"TEN"
 ],
 "5103940": [
 "DET"
@@ -7071,9 +7092,7 @@
 "group": "specialTeam",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/17372.png",
 "height": 74.0,
-"injuries": [
-"Questionable"
-],
+"injuries": [],
 "jersey": "9",
 "last": "Boswell",
 "name": "Chris Boswell",
@@ -9549,9 +9568,7 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3110565.png",
 "height": 71.0,
-"injuries": [
-"Questionable"
-],
+"injuries": [],
 "jersey": "5",
 "last": "Williams",
 "name": "Quincy Williams",
@@ -11587,7 +11604,9 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3858276.png",
 "height": 73.0,
-"injuries": [],
+"injuries": [
+"Out"
+],
 "jersey": "21",
 "last": "Hawkins",
 "name": "Jaylinn Hawkins",
@@ -22436,7 +22455,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4361411.png",
 "height": 77.0,
 "injuries": [
-"Questionable"
+"Out"
 ],
 "jersey": "88",
 "last": "Freiermuth",
@@ -27542,7 +27561,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4427132.png",
 "height": 76.0,
 "injuries": [
-"Out"
+"Questionable"
 ],
 "jersey": "79",
 "last": "Ekwonu",
@@ -30120,7 +30139,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429676.png",
 "height": 69.0,
 "injuries": [
-"Injured Reserve"
+"Questionable"
 ],
 "jersey": "32",
 "last": "Goodson",
@@ -36868,7 +36887,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4601278.png",
 "height": 73.0,
 "injuries": [
-"Doubtful"
+"Out"
 ],
 "jersey": "2",
 "last": "Wiggins",
@@ -40517,7 +40536,9 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4686772.png",
 "height": 73.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "0",
 "last": "Gonzalez",
 "name": "Christian Gonzalez",
@@ -43608,7 +43629,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4808759.png",
 "height": 74.0,
 "injuries": [
-"Out"
+"Injured Reserve"
 ],
 "jersey": "80",
 "last": "Brown",
