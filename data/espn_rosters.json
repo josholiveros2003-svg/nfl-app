@@ -7318,7 +7318,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2573079.png",
 "height": 77.0,
-"injuries": [],
+"injuries": [
+"Out"
+],
 "jersey": "11",
 "last": "Wentz",
 "name": "Carson Wentz",
@@ -8316,7 +8318,9 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2980080.png",
 "height": 77.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "91",
 "last": "Wise Jr.",
 "name": "Deatrich Wise Jr.",
@@ -10908,9 +10912,7 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3127273.png",
 "height": 75.0,
-"injuries": [
-"Questionable"
-],
+"injuries": [],
 "jersey": "4",
 "last": "Luvu",
 "name": "Frankie Luvu",
@@ -19301,7 +19303,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4243371.png",
 "height": 72.0,
 "injuries": [],
-"jersey": null,
+"jersey": "47",
 "last": "Patterson",
 "name": "Riley Patterson",
 "pos": "PK",
@@ -20408,7 +20410,9 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4258198.png",
 "height": 72.0,
-"injuries": [],
+"injuries": [
+"Out"
+],
 "jersey": "56",
 "last": "Ross",
 "name": "Josh Ross",
@@ -20623,7 +20627,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4259252.png",
 "height": 74.0,
 "injuries": [
-"Questionable"
+"Out"
 ],
 "jersey": "23",
 "last": "Pierre",
@@ -21752,7 +21756,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4360637.png",
 "height": 73.0,
-"injuries": [],
+"injuries": [
+"Out"
+],
 "jersey": "82",
 "last": "Jones",
 "name": "Jeshaun Jones",
@@ -22235,7 +22241,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4361112.png",
 "height": 76.0,
 "injuries": [],
-"jersey": "48",
+"jersey": "83",
 "last": "Culp",
 "name": "Devin Culp",
 "pos": "TE",
@@ -23680,7 +23686,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4362580.png",
 "height": 78.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "79",
 "last": "Raimann",
 "name": "Bernhard Raimann",
@@ -26830,7 +26838,9 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4426422.png",
 "height": 72.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "23",
 "last": "Hill",
 "name": "Dax Hill",
@@ -33014,7 +33024,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4432722.png",
 "height": 74.0,
-"injuries": [],
+"injuries": [
+"Out"
+],
 "jersey": "16",
 "last": "Kaliakmanis",
 "name": "Athan Kaliakmanis",
@@ -35596,7 +35608,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4573398.png",
 "height": 74.0,
-"injuries": [],
+"injuries": [
+"Out"
+],
 "jersey": "12",
 "last": "Brosmer",
 "name": "Max Brosmer",
@@ -35662,7 +35676,9 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4574008.png",
 "height": 75.0,
-"injuries": [],
+"injuries": [
+"Out"
+],
 "jersey": "54",
 "last": "Dyson Jr.",
 "name": "Kenny Dyson Jr.",
@@ -37158,7 +37174,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4605488.png",
 "height": 78.0,
-"injuries": [],
+"injuries": [
+"Out"
+],
 "jersey": "62",
 "last": "Togiai",
 "name": "Tanoa Togiai",
@@ -39910,7 +39928,9 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685562.png",
 "height": 77.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "94",
 "last": "Stewart",
 "name": "Shemar Stewart",
@@ -43225,7 +43245,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4710865.png",
 "height": 73.0,
 "injuries": [],
-"jersey": "8",
+"jersey": "6",
 "last": "Thomas",
 "name": "Jakobe Thomas",
 "pos": "S",
@@ -48320,7 +48340,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5151317.png",
 "height": 69.0,
-"injuries": [],
+"injuries": [
+"Out"
+],
 "jersey": "34",
 "last": "Henry Jr.",
 "name": "Robert Henry Jr.",
@@ -48402,7 +48424,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5153070.png",
 "height": 79.0,
-"injuries": [],
+"injuries": [
+"Out"
+],
 "jersey": "77",
 "last": "Pole",
 "name": "Esa Pole",
