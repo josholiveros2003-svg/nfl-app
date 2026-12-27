@@ -8319,7 +8319,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2980080.png",
 "height": 77.0,
 "injuries": [
-"Questionable"
+"Out"
 ],
 "jersey": "91",
 "last": "Wise Jr.",
@@ -24100,7 +24100,9 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4363097.png",
 "height": 72.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "35",
 "last": "Butler",
 "name": "Percy Butler",
