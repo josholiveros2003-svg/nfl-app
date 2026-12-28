@@ -10380,7 +10380,9 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3121415.png",
 "height": 73.0,
-"injuries": [],
+"injuries": [
+"Out"
+],
 "jersey": "24",
 "last": "Hooker",
 "name": "Malik Hooker",
@@ -16330,7 +16332,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4045305.png",
 "height": 75.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "80",
 "last": "Thomas",
 "name": "Ian Thomas",
@@ -21704,7 +21708,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4360499.png",
 "height": 74.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "65",
 "last": "Linderbaum",
 "name": "Tyler Linderbaum",
@@ -21720,7 +21726,9 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4360502.png",
 "height": 72.0,
-"injuries": [],
+"injuries": [
+"Out"
+],
 "jersey": "26",
 "last": "Merriweather",
 "name": "Kaevon Merriweather",
@@ -22119,7 +22127,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4360964.png",
 "height": 80.0,
 "injuries": [
-"Questionable"
+"Out"
 ],
 "jersey": "68",
 "last": "Faalele",
@@ -23290,7 +23298,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4362066.png",
 "height": 76.0,
-"injuries": [],
+"injuries": [
+"Out"
+],
 "jersey": "75",
 "last": "Klein",
 "name": "Elijah Klein",
@@ -24443,7 +24453,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4367210.png",
 "height": 76.0,
 "injuries": [
-"Questionable"
+"Out"
 ],
 "jersey": "91",
 "last": "Ogbonnia",
@@ -26504,7 +26514,9 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4426332.png",
 "height": 76.0,
-"injuries": [],
+"injuries": [
+"Out"
+],
 "jersey": "98",
 "last": "Pickens",
 "name": "Zacch Pickens",
@@ -29934,7 +29946,9 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429249.png",
 "height": 76.0,
-"injuries": [],
+"injuries": [
+"Out"
+],
 "jersey": "45",
 "last": "Barron",
 "name": "Justin Barron",
@@ -30264,9 +30278,7 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429676.png",
 "height": 69.0,
-"injuries": [
-"Questionable"
-],
+"injuries": [],
 "jersey": "32",
 "last": "Goodson",
 "name": "Tyler Goodson",
@@ -37764,7 +37776,9 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4612298.png",
 "height": 73.0,
-"injuries": [],
+"injuries": [
+"Out"
+],
 "jersey": "98",
 "last": "Regis",
 "name": "Albert Regis",
@@ -39641,7 +39655,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685415.png",
 "height": 73.0,
 "injuries": [
-"Questionable"
+"Out"
 ],
 "jersey": "12",
 "last": "Hunter",
@@ -40666,7 +40680,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4686658.png",
 "height": 74.0,
-"injuries": [],
+"injuries": [
+"Out"
+],
 "jersey": "4",
 "last": "Washington Jr.",
 "name": "Mike Washington Jr.",
@@ -44054,9 +44070,7 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4832800.png",
 "height": 76.0,
-"injuries": [
-"Questionable"
-],
+"injuries": [],
 "jersey": "12",
 "last": "Boston",
 "name": "Denzel Boston",
@@ -44172,7 +44186,9 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4836472.png",
 "height": 74.0,
-"injuries": [],
+"injuries": [
+"Out"
+],
 "jersey": "57",
 "last": "Thomas Jr.",
 "name": "Bryan Thomas Jr.",
@@ -46526,7 +46542,9 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4912185.png",
 "height": 73.0,
-"injuries": [],
+"injuries": [
+"Out"
+],
 "jersey": "22",
 "last": "Huskey",
 "name": "Jalen Huskey",
