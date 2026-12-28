@@ -1014,6 +1014,9 @@
 "3915777": [
 "TB"
 ],
+"3915802": [
+"DET"
+],
 "3915834": [
 "DAL"
 ],
@@ -1422,6 +1425,9 @@
 "4036261": [
 "CHI"
 ],
+"4036335": [
+"DET"
+],
 "4036378": [
 "GB"
 ],
@@ -1748,9 +1754,6 @@
 ],
 "4240255": [
 "LA"
-],
-"4240269": [
-"DET"
 ],
 "4240391": [
 "NE"
@@ -2171,9 +2174,6 @@
 ],
 "4248047": [
 "NO"
-],
-"4248425": [
-"MIA"
 ],
 "4248455": [
 "SEA"
@@ -3248,9 +3248,6 @@
 ],
 "4426875": [
 "DAL"
-],
-"4426882": [
-"PIT"
 ],
 "4426883": [
 "BUF"
@@ -5517,6 +5514,9 @@
 "4726127": [
 "CIN"
 ],
+"4746079": [
+"BUF"
+],
 "4769895": [
 "BAL"
 ],
@@ -6732,7 +6732,9 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/15846.png",
 "height": 75.0,
-"injuries": [],
+"injuries": [
+"Injured Reserve"
+],
 "jersey": "94",
 "last": "Jenkins",
 "name": "John Jenkins",
@@ -6798,7 +6800,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/15946.png",
 "height": 77.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "68",
 "last": "Quessenberry",
 "name": "David Quessenberry",
@@ -11721,6 +11725,22 @@
 "weight": 206.0,
 "years": 8
 },
+"3886598": {
+"birth": "1997-07-10",
+"college": "Tennessee",
+"first": "Jauan",
+"group": "practiceSquad",
+"headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3886598.png",
+"height": 75.0,
+"injuries": [],
+"jersey": null,
+"last": "Jennings",
+"name": "Jauan Jennings",
+"pos": "WR",
+"team": "WAS",
+"weight": 212.0,
+"years": 6
+},
 "3886601": {
 "birth": "1995-10-20",
 "college": "Tennessee",
@@ -15453,6 +15473,22 @@
 "weight": 208.0,
 "years": 8
 },
+"4039010": {
+"birth": "1998-01-02",
+"college": "Washington",
+"first": "Myles",
+"group": "practiceSquad",
+"headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4039010.png",
+"height": 69.0,
+"injuries": [],
+"jersey": null,
+"last": "Bryant",
+"name": "Myles Bryant",
+"pos": "S",
+"team": "SEA",
+"weight": 185.0,
+"years": 7
+},
 "4039018": {
 "birth": "1997-09-10",
 "college": "Washington",
@@ -16750,7 +16786,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4076803.png",
 "height": 74.0,
-"injuries": [],
+"injuries": [
+"Injured Reserve"
+],
 "jersey": "67",
 "last": "Meredith",
 "name": "Jordan Meredith",
@@ -17109,7 +17147,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4240269.png",
 "height": 78.0,
 "injuries": [
-"Injured Reserve"
+"Questionable"
 ],
 "jersey": "92",
 "last": "Turner",
@@ -18875,7 +18913,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4242512.png",
 "height": 73.0,
 "injuries": [
-"Questionable"
+"Out"
 ],
 "jersey": "2",
 "last": "Willis",
@@ -19008,7 +19046,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4242557.png",
 "height": 79.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "84",
 "last": "Parkinson",
 "name": "Colby Parkinson",
@@ -20929,6 +20969,22 @@
 "weight": 334.0,
 "years": 4
 },
+"4259762": {
+"birth": "1998-09-29",
+"college": "Miami",
+"first": "Jonathan",
+"group": "practiceSquad",
+"headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4259762.png",
+"height": 77.0,
+"injuries": [],
+"jersey": null,
+"last": "Ford",
+"name": "Jonathan Ford",
+"pos": "DT",
+"team": "ATL",
+"weight": 338.0,
+"years": 5
+},
 "4259804": {
 "birth": "1998-02-15",
 "college": "Mississippi State",
@@ -21657,11 +21713,11 @@
 "birth": "2000-04-07",
 "college": "Iowa",
 "first": "Tyler",
-"group": "offense",
+"group": "injuredReserveOrOut",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4360499.png",
 "height": 74.0,
 "injuries": [
-"Questionable"
+"Out"
 ],
 "jersey": "65",
 "last": "Linderbaum",
@@ -24323,7 +24379,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4367199.png",
 "height": 76.0,
 "injuries": [
-"Questionable"
+"Out"
 ],
 "jersey": "71",
 "last": "Gaines II",
@@ -25097,7 +25153,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4372096.png",
 "height": 77.0,
 "injuries": [
-"Questionable"
+"Out"
 ],
 "jersey": "86",
 "last": "Schoonmaker",
@@ -46213,7 +46269,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4905597.png",
 "height": 77.0,
 "injuries": [
-"Injured Reserve"
+"Questionable"
 ],
 "jersey": "72",
 "last": "Cooper",
@@ -47349,7 +47405,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5083656.png",
 "height": 73.0,
 "injuries": [
-"Injured Reserve"
+"Questionable"
 ],
 "jersey": "31",
 "last": "Kone",
@@ -48447,22 +48503,6 @@
 "pos": "DE",
 "team": "LV",
 "weight": 239.0,
-"years": 0
-},
-"5155179": {
-"birth": "2002-03-13",
-"college": "California",
-"first": "Jacob",
-"group": "practiceSquad",
-"headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5155179.png",
-"height": 67.0,
-"injuries": [],
-"jersey": null,
-"last": "De Jesus",
-"name": "Jacob De Jesus",
-"pos": "WR",
-"team": "SEA",
-"weight": 170.0,
 "years": 0
 },
 "5155825": {
