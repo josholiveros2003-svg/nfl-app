@@ -1365,6 +1365,9 @@
 "4035791": [
 "JAX"
 ],
+"4035817": [
+"CLE"
+],
 "4035824": [
 "NYJ"
 ],
@@ -8462,11 +8465,11 @@
 "birth": "1995-04-08",
 "college": "Nebraska",
 "first": "Maliek",
-"group": "defense",
+"group": "injuredReserveOrOut",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3040471.png",
 "height": 74.0,
 "injuries": [
-"Out"
+"Injured Reserve"
 ],
 "jersey": "96",
 "last": "Collins",
@@ -14630,7 +14633,7 @@
 "birth": "1998-04-02",
 "college": "UCLA",
 "first": "Krys",
-"group": "practiceSquad",
+"group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4035817.png",
 "height": 74.0,
 "injuries": [],
@@ -24441,6 +24444,22 @@
 "team": "TEN",
 "weight": 255.0,
 "years": 2
+},
+"4367835": {
+"birth": "1999-12-15",
+"college": "Notre Dame",
+"first": "Chris",
+"group": "practiceSquad",
+"headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4367835.png",
+"height": 73.0,
+"injuries": [],
+"jersey": "65",
+"last": "Smith",
+"name": "Chris Smith",
+"pos": "DT",
+"team": "CLE",
+"weight": 320.0,
+"years": 0
 },
 "4367995": {
 "birth": "1999-07-01",
