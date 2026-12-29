@@ -6744,7 +6744,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/16076.png",
 "height": 76.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "64",
 "last": "Hubbard",
 "name": "Chris Hubbard",
@@ -19735,22 +19737,6 @@
 "weight": 321.0,
 "years": 5
 },
-"4248425": {
-"birth": "1998-12-26",
-"college": "SE Louisiana",
-"first": "Carlos",
-"group": "offense",
-"headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4248425.png",
-"height": 71.0,
-"injuries": [],
-"jersey": "26",
-"last": "Washington Jr.",
-"name": "Carlos Washington Jr.",
-"pos": "RB",
-"team": "MIA",
-"weight": 210.0,
-"years": 0
-},
 "4248455": {
 "birth": "1998-06-26",
 "college": "Yale",
@@ -30250,7 +30236,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429795.png",
 "height": 69.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "0",
 "last": "Gibbs",
 "name": "Jahmyr Gibbs",
@@ -33316,7 +33304,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4433970.png",
 "height": 75.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "18",
 "last": "McCarthy",
 "name": "J.J. McCarthy",
@@ -41404,7 +41394,9 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4692025.png",
 "height": 72.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "32",
 "last": "Branch",
 "name": "Brian Branch",
@@ -47299,7 +47291,7 @@
 "birth": "2002-03-03",
 "college": "Western Michigan",
 "first": "Bilhal",
-"group": "injuredReserveOrOut",
+"group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5083656.png",
 "height": 73.0,
 "injuries": [],
