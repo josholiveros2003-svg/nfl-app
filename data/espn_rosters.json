@@ -498,6 +498,9 @@
 "3051942": [
 "TB"
 ],
+"3052059": [
+"WAS"
+],
 "3052096": [
 "PHI"
 ],
@@ -6923,7 +6926,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/16737.png",
 "height": 77.0,
 "injuries": [
-"Out"
+"Questionable"
 ],
 "jersey": "5",
 "last": "Evans",
@@ -6957,7 +6960,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/16772.png",
 "height": 75.0,
 "injuries": [
-"Out"
+"Questionable"
 ],
 "jersey": "17",
 "last": "Van Noy",
@@ -7509,7 +7512,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2576925.png",
 "height": 78.0,
 "injuries": [
-"Out"
+"Questionable"
 ],
 "jersey": "88",
 "last": "Waller",
@@ -7759,7 +7762,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2971027.png",
 "height": 70.0,
 "injuries": [
-"Out"
+"Questionable"
 ],
 "jersey": "31",
 "last": "Jones",
@@ -8247,7 +8250,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2980080.png",
 "height": 77.0,
 "injuries": [
-"Questionable"
+"Injured Reserve"
 ],
 "jersey": "91",
 "last": "Wise Jr.",
@@ -10177,7 +10180,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3120464.png",
 "height": 76.0,
 "injuries": [
-"Out"
+"Questionable"
 ],
 "jersey": "91",
 "last": "Franklin-Myers",
@@ -10735,6 +10738,22 @@
 "weight": 210.0,
 "years": 4
 },
+"3125356": {
+"birth": "1996-02-02",
+"college": "Utah State",
+"first": "Jalen",
+"group": "practiceSquad",
+"headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3125356.png",
+"height": 70.0,
+"injuries": [],
+"jersey": "35",
+"last": "Davis",
+"name": "Jalen Davis",
+"pos": "CB",
+"team": "CIN",
+"weight": 186.0,
+"years": 6
+},
 "3126352": {
 "birth": "1995-11-14",
 "college": "Alabama",
@@ -10795,7 +10814,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3126486.png",
 "height": 72.0,
 "injuries": [
-"Out"
+"Questionable"
 ],
 "jersey": "19",
 "last": "Samuel Sr.",
@@ -11567,7 +11586,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3858276.png",
 "height": 73.0,
 "injuries": [
-"Out"
+"Questionable"
 ],
 "jersey": "21",
 "last": "Hawkins",
@@ -12505,7 +12524,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3916655.png",
 "height": 77.0,
 "injuries": [
-"Out"
+"Questionable"
 ],
 "jersey": "98",
 "last": "Crosby",
@@ -13049,7 +13068,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3925350.png",
 "height": 74.0,
 "injuries": [
-"Out"
+"Questionable"
 ],
 "jersey": "33",
 "last": "Jennings",
@@ -13199,7 +13218,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3929636.png",
 "height": 76.0,
 "injuries": [
-"Out"
+"Questionable"
 ],
 "jersey": "85",
 "last": "Charles",
@@ -13331,7 +13350,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3929865.png",
 "height": 77.0,
 "injuries": [
-"Out"
+"Questionable"
 ],
 "jersey": "90",
 "last": "Omenihu",
@@ -13365,7 +13384,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3929936.png",
 "height": 76.0,
 "injuries": [
-"Out"
+"Questionable"
 ],
 "jersey": "76",
 "last": "Runyan",
@@ -13499,7 +13518,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3932335.png",
 "height": 74.0,
 "injuries": [
-"Out"
+"Questionable"
 ],
 "jersey": "23",
 "last": "Anderson",
@@ -13875,7 +13894,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4034790.png",
 "height": 69.0,
 "injuries": [
-"Out"
+"Questionable"
 ],
 "jersey": "31",
 "last": "Winfield Jr.",
@@ -14167,7 +14186,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4035270.png",
 "height": 79.0,
 "injuries": [
-"Out"
+"Questionable"
 ],
 "jersey": "77",
 "last": "Cochran",
@@ -14745,7 +14764,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4036063.png",
 "height": 76.0,
 "injuries": [
-"Out"
+"Questionable"
 ],
 "jersey": "91",
 "last": "Jones II",
@@ -15725,7 +15744,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4040608.png",
 "height": 76.0,
 "injuries": [
-"Out"
+"Questionable"
 ],
 "jersey": "0",
 "last": "Cooper",
@@ -15791,7 +15810,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4040655.png",
 "height": 71.0,
 "injuries": [
-"Out"
+"Questionable"
 ],
 "jersey": "17",
 "last": "Mooney",
@@ -16053,7 +16072,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4043169.png",
 "height": 75.0,
 "injuries": [
-"Out"
+"Questionable"
 ],
 "jersey": "11",
 "last": "Chinn",
@@ -17399,7 +17418,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4240596.png",
 "height": 73.0,
 "injuries": [
-"Out"
+"Questionable"
 ],
 "jersey": "26",
 "last": "Henderson",
@@ -17711,7 +17730,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4240900.png",
 "height": 74.0,
 "injuries": [
-"Out"
+"Questionable"
 ],
 "jersey": "47",
 "last": "Johnson",
@@ -18121,7 +18140,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4241597.png",
 "height": 72.0,
 "injuries": [
-"Out"
+"Questionable"
 ],
 "jersey": "0",
 "last": "Henley",
@@ -18173,7 +18192,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4241802.png",
 "height": 71.0,
 "injuries": [
-"Out"
+"Questionable"
 ],
 "jersey": "88",
 "last": "Reagor",
@@ -18447,7 +18466,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4242227.png",
 "height": 75.0,
 "injuries": [
-"Out"
+"Questionable"
 ],
 "jersey": "69",
 "last": "Ingram",
@@ -18767,7 +18786,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4242488.png",
 "height": 70.0,
 "injuries": [
-"Out"
+"Questionable"
 ],
 "jersey": "2",
 "last": "Lenoir",
@@ -18883,7 +18902,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4242547.png",
 "height": 73.0,
 "injuries": [
-"Out"
+"Questionable"
 ],
 "jersey": "21",
 "last": "Adebo",
@@ -19245,7 +19264,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4243375.png",
 "height": 75.0,
 "injuries": [
-"Out"
+"Questionable"
 ],
 "jersey": "64",
 "last": "Parham",
@@ -19593,7 +19612,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4245185.png",
 "height": 76.0,
 "injuries": [
-"Out"
+"Questionable"
 ],
 "jersey": "2",
 "last": "Woolen",
@@ -20537,7 +20556,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4259252.png",
 "height": 74.0,
 "injuries": [
-"Out"
+"Questionable"
 ],
 "jersey": "23",
 "last": "Pierre",
@@ -21433,7 +21452,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4360378.png",
 "height": 72.0,
 "injuries": [
-"Out"
+"Questionable"
 ],
 "jersey": "20",
 "last": "Martin",
@@ -21571,7 +21590,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4360488.png",
 "height": 75.0,
 "injuries": [
-"Out"
+"Questionable"
 ],
 "jersey": "8",
 "last": "Brents",
@@ -21999,7 +22018,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4360964.png",
 "height": 80.0,
 "injuries": [
-"Out"
+"Questionable"
 ],
 "jersey": "68",
 "last": "Faalele",
@@ -22117,7 +22136,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4361093.png",
 "height": 71.0,
 "injuries": [
-"Out"
+"Doubtful"
 ],
 "jersey": "6",
 "last": "Gordon",
@@ -22429,7 +22448,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4361411.png",
 "height": 77.0,
 "injuries": [
-"Out"
+"Questionable"
 ],
 "jersey": "88",
 "last": "Freiermuth",
@@ -22673,7 +22692,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4361529.png",
 "height": 70.0,
 "injuries": [
-"Out"
+"Questionable"
 ],
 "jersey": "10",
 "last": "Pacheco",
@@ -24183,7 +24202,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4366031.png",
 "height": 70.0,
 "injuries": [
-"Out"
+"Questionable"
 ],
 "jersey": "1",
 "last": "Dell",
@@ -24315,7 +24334,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4367210.png",
 "height": 76.0,
 "injuries": [
-"Out"
+"Questionable"
 ],
 "jersey": "91",
 "last": "Ogbonnia",
@@ -24413,7 +24432,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4367828.png",
 "height": 75.0,
 "injuries": [
-"Out"
+"Questionable"
 ],
 "jersey": "56",
 "last": "Jones",
@@ -24859,7 +24878,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4372020.png",
 "height": 71.0,
 "injuries": [
-"Out"
+"Questionable"
 ],
 "jersey": "29",
 "last": "Jobe",
@@ -25799,7 +25818,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4379397.png",
 "height": 73.0,
 "injuries": [
-"Out"
+"Questionable"
 ],
 "jersey": "7",
 "last": "Campbell",
@@ -26505,7 +26524,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4426350.png",
 "height": 74.0,
 "injuries": [
-"Out"
+"Questionable"
 ],
 "jersey": "39",
 "last": "To'oTo'o",
@@ -26619,7 +26638,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4426385.png",
 "height": 73.0,
 "injuries": [
-"Out"
+"Questionable"
 ],
 "jersey": "26",
 "last": "Charbonnet",
@@ -26931,7 +26950,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4426502.png",
 "height": 76.0,
 "injuries": [
-"Out"
+"Questionable"
 ],
 "jersey": "5",
 "last": "London",
@@ -27523,7 +27542,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4427132.png",
 "height": 76.0,
 "injuries": [
-"Out"
+"Questionable"
 ],
 "jersey": "79",
 "last": "Ekwonu",
@@ -27703,7 +27722,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4427356.png",
 "height": 73.0,
 "injuries": [
-"Out"
+"Questionable"
 ],
 "jersey": "36",
 "last": "Hadden",
@@ -28293,7 +28312,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4428328.png",
 "height": 74.0,
 "injuries": [
-"Out"
+"Questionable"
 ],
 "jersey": "2",
 "last": "Banks",
@@ -28473,7 +28492,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4428512.png",
 "height": 74.0,
 "injuries": [
-"Out"
+"Questionable"
 ],
 "jersey": "15",
 "last": "Slovis",
@@ -28523,7 +28542,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4428550.png",
 "height": 73.0,
 "injuries": [
-"Out"
+"Doubtful"
 ],
 "jersey": "48",
 "last": "Speights",
@@ -29153,7 +29172,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429018.png",
 "height": 72.0,
 "injuries": [
-"Out"
+"Questionable"
 ],
 "jersey": "27",
 "last": "Mickens",
@@ -29335,7 +29354,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429067.png",
 "height": 69.0,
 "injuries": [
-"Out"
+"Questionable"
 ],
 "jersey": "20",
 "last": "Phillips III",
@@ -29401,7 +29420,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429086.png",
 "height": 76.0,
 "injuries": [
-"Out"
+"Questionable"
 ],
 "jersey": "87",
 "last": "Mayer",
@@ -30471,7 +30490,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4430065.png",
 "height": 75.0,
 "injuries": [
-"Out"
+"Questionable"
 ],
 "jersey": "52",
 "last": "Johnson",
@@ -30947,7 +30966,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4430807.png",
 "height": 71.0,
 "injuries": [
-"Out"
+"Questionable"
 ],
 "jersey": "7",
 "last": "Robinson",
@@ -31515,7 +31534,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4431194.png",
 "height": 70.0,
 "injuries": [
-"Out"
+"Questionable"
 ],
 "jersey": "33",
 "last": "Bowman Jr.",
@@ -32149,7 +32168,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4431545.png",
 "height": 71.0,
 "injuries": [
-"Out"
+"Questionable"
 ],
 "jersey": "28",
 "last": "Shipley",
@@ -32923,7 +32942,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4432715.png",
 "height": 78.0,
 "injuries": [
-"Out"
+"Questionable"
 ],
 "jersey": "94",
 "last": "Jackson",
@@ -33105,7 +33124,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4432777.png",
 "height": 72.0,
 "injuries": [
-"Doubtful"
+"Out"
 ],
 "jersey": "54",
 "last": "Trotter Jr.",
@@ -33305,7 +33324,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4433970.png",
 "height": 75.0,
 "injuries": [
-"Questionable"
+"Doubtful"
 ],
 "jersey": "18",
 "last": "McCarthy",
@@ -33598,9 +33617,7 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4566092.png",
 "height": 71.0,
-"injuries": [
-"Out"
-],
+"injuries": [],
 "jersey": "2",
 "last": "Rakestraw Jr.",
 "name": "Ennis Rakestraw Jr.",
@@ -33893,7 +33910,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4567156.png",
 "height": 74.0,
 "injuries": [
-"Out"
+"Questionable"
 ],
 "jersey": "13",
 "last": "Burks",
@@ -35135,7 +35152,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4570546.png",
 "height": 74.0,
 "injuries": [
-"Out"
+"Questionable"
 ],
 "jersey": "47",
 "last": "Bozeman",
@@ -36206,9 +36223,7 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4590292.png",
 "height": 78.0,
-"injuries": [
-"Out"
-],
+"injuries": [],
 "jersey": "86",
 "last": "Fidone II",
 "name": "Thomas Fidone II",
@@ -36225,7 +36240,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4591008.png",
 "height": 75.0,
 "injuries": [
-"Out"
+"Questionable"
 ],
 "jersey": "55",
 "last": "Norman-Lott",
@@ -36777,7 +36792,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4600415.png",
 "height": 75.0,
 "injuries": [
-"Out"
+"Questionable"
 ],
 "jersey": "51",
 "last": "Hall Jr.",
@@ -36861,7 +36876,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4601278.png",
 "height": 73.0,
 "injuries": [
-"Out"
+"Questionable"
 ],
 "jersey": "2",
 "last": "Wiggins",
@@ -37583,7 +37598,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4612387.png",
 "height": 76.0,
 "injuries": [
-"Out"
+"Questionable"
 ],
 "jersey": "91",
 "last": "Anudike-Uzomah",
@@ -38117,7 +38132,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4682909.png",
 "height": 70.0,
 "injuries": [
-"Out"
+"Questionable"
 ],
 "jersey": "27",
 "last": "Walley",
@@ -38186,7 +38201,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4683062.png",
 "height": 71.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "1",
 "last": "Worthy",
 "name": "Xavier Worthy",
@@ -39437,7 +39454,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685415.png",
 "height": 73.0,
 "injuries": [
-"Out"
+"Questionable"
 ],
 "jersey": "12",
 "last": "Hunter",
@@ -40421,7 +40438,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4686612.png",
 "height": 75.0,
 "injuries": [
-"Out"
+"Questionable"
 ],
 "jersey": "9",
 "last": "Harris",
@@ -40789,7 +40806,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4688552.png",
 "height": 78.0,
 "injuries": [
-"Out"
+"Questionable"
 ],
 "jersey": "83",
 "last": "Latu",
@@ -40936,9 +40953,7 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4689333.png",
 "height": 74.0,
-"injuries": [
-"Out"
-],
+"injuries": [],
 "jersey": "90",
 "last": "Wheat",
 "name": "Tyrus Wheat",
@@ -41823,7 +41838,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4694334.png",
 "height": 69.0,
 "injuries": [
-"Out"
+"Questionable"
 ],
 "jersey": "38",
 "last": "Martin",
@@ -41987,7 +42002,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4695705.png",
 "height": 78.0,
 "injuries": [
-"Out"
+"Questionable"
 ],
 "jersey": "83",
 "last": "Klein",
@@ -42501,7 +42516,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4698597.png",
 "height": 71.0,
 "injuries": [
-"Out"
+"Doubtful"
 ],
 "jersey": "19",
 "last": "Brown",
@@ -42943,7 +42958,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4709695.png",
 "height": 74.0,
 "injuries": [
-"Out"
+"Questionable"
 ],
 "jersey": "43",
 "last": "Sharar",
@@ -43311,7 +43326,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4715355.png",
 "height": 71.0,
 "injuries": [
-"Out"
+"Questionable"
 ],
 "jersey": "80",
 "last": "Cooper",
@@ -43733,7 +43748,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4819257.png",
 "height": 77.0,
 "injuries": [
-"Out"
+"Questionable"
 ],
 "jersey": "71",
 "last": "Savaiinaea",
@@ -44713,7 +44728,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4871023.png",
 "height": 74.0,
 "injuries": [
-"Out"
+"Questionable"
 ],
 "jersey": "14",
 "last": "Tate",
@@ -46237,7 +46252,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4911851.png",
 "height": 72.0,
 "injuries": [
-"Out"
+"Questionable"
 ],
 "jersey": "5",
 "last": "Allen Jr.",
@@ -46683,7 +46698,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5076652.png",
 "height": 72.0,
 "injuries": [
-"Out"
+"Questionable"
 ],
 "jersey": "2",
 "last": "Cisse",
@@ -47110,9 +47125,7 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5082353.png",
 "height": 76.0,
-"injuries": [
-"Out"
-],
+"injuries": [],
 "jersey": "74",
 "last": "Davis",
 "name": "J.C. Davis",
@@ -47176,9 +47189,7 @@
 "group": "specialTeam",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5082424.png",
 "height": 75.0,
-"injuries": [
-"Out"
-],
+"injuries": [],
 "jersey": "34",
 "last": "Zvada",
 "name": "Dominic Zvada",
@@ -47721,7 +47732,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5092959.png",
 "height": 77.0,
 "injuries": [
-"Out"
+"Questionable"
 ],
 "jersey": "77",
 "last": "Puni",
@@ -47738,9 +47749,7 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5093004.png",
 "height": 69.0,
-"injuries": [
-"Out"
-],
+"injuries": [],
 "jersey": "6",
 "last": "Abney II",
 "name": "Keith Abney II",
@@ -47873,7 +47882,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5099542.png",
 "height": 74.0,
 "injuries": [
-"Out"
+"Questionable"
 ],
 "jersey": "31",
 "last": "Williams Jr.",
@@ -47958,9 +47967,7 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5123663.png",
 "height": 76.0,
-"injuries": [
-"Out"
-],
+"injuries": [],
 "jersey": "18",
 "last": "TeSlaa",
 "name": "Isaac TeSlaa",
