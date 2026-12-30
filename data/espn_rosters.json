@@ -4971,6 +4971,9 @@
 "4685562": [
 "CIN"
 ],
+"4685582": [
+"ARI"
+],
 "4685590": [
 "ATL"
 ],
@@ -16867,7 +16870,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4239140.png",
 "height": 79.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "72",
 "last": "Van Demark",
 "name": "Ryan Van Demark",
@@ -21367,7 +21372,9 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4360277.png",
 "height": 75.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "61",
 "last": "Redmond",
 "name": "Jalen Redmond",
@@ -24348,7 +24355,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4367199.png",
 "height": 76.0,
 "injuries": [
-"Out"
+"Injured Reserve"
 ],
 "jersey": "71",
 "last": "Gaines II",
@@ -37059,7 +37066,9 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4602019.png",
 "height": 78.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "95",
 "last": "Banks",
 "name": "Caleb Banks",
@@ -42153,7 +42162,9 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4695609.png",
 "height": 75.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "5",
 "last": "Vaughn",
 "name": "Zemaiah Vaughn",
