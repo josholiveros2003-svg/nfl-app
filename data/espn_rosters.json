@@ -8862,6 +8862,22 @@
 "weight": 245.0,
 "years": 10
 },
+"3046287": {
+"birth": "1994-07-28",
+"college": "Boston College",
+"first": "Matt",
+"group": "practiceSquad",
+"headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3046287.png",
+"height": 72.0,
+"injuries": [],
+"jersey": null,
+"last": "Milano",
+"name": "Matt Milano",
+"pos": "LB",
+"team": "CHI",
+"weight": 223.0,
+"years": null
+},
 "3046439": {
 "birth": "1994-12-07",
 "college": "Arkansas",
@@ -25822,7 +25838,7 @@
 "birth": "1997-02-28",
 "college": "Florida International",
 "first": "Teair",
-"group": "defense",
+"group": "injuredReserveOrOut",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4374269.png",
 "height": 74.0,
 "injuries": [
