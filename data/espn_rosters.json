@@ -3123,6 +3123,9 @@
 "4426372": [
 "BAL"
 ],
+"4426374": [
+"MIA"
+],
 "4426376": [
 "SEA"
 ],
@@ -4730,6 +4733,9 @@
 ],
 "4683062": [
 "KC"
+],
+"4683096": [
+"TB"
 ],
 "4683101": [
 "MIA"
@@ -13956,7 +13962,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4034790.png",
 "height": 69.0,
 "injuries": [
-"Questionable"
+"Injured Reserve"
 ],
 "jersey": "31",
 "last": "Winfield Jr.",
@@ -21593,9 +21599,7 @@
 "group": "practiceSquad",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4360438.png",
 "height": 72.0,
-"injuries": [
-"Questionable"
-],
+"injuries": [],
 "jersey": null,
 "last": "Aiyuk",
 "name": "Brandon Aiyuk",
@@ -23698,7 +23702,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4362580.png",
 "height": 78.0,
 "injuries": [
-"Questionable"
+"Out"
 ],
 "jersey": "79",
 "last": "Raimann",
@@ -25910,7 +25914,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4379397.png",
 "height": 73.0,
 "injuries": [
-"Questionable"
+"Doubtful"
 ],
 "jersey": "7",
 "last": "Campbell",
@@ -26975,7 +26979,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4426485.png",
 "height": 74.0,
-"injuries": [],
+"injuries": [
+"Out"
+],
 "jersey": "18",
 "last": "Mingo",
 "name": "Jonathan Mingo",
@@ -44888,7 +44894,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4870998.png",
 "height": 74.0,
 "injuries": [
-"Out"
+"Injured Reserve"
 ],
 "jersey": "45",
 "last": "Trotter",
