@@ -3135,6 +3135,9 @@
 "4426388": [
 "DET"
 ],
+"4426393": [
+"LV"
+],
 "4426403": [
 "WAS"
 ],
@@ -4851,6 +4854,9 @@
 "4685298": [
 "NE"
 ],
+"4685305": [
+"LV"
+],
 "4685307": [
 "MIA"
 ],
@@ -6172,6 +6178,9 @@
 "PHI"
 ],
 "5220680": [
+"TB"
+],
+"5225091": [
 "TB"
 ],
 "5225251": [
@@ -17494,7 +17503,9 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4240610.png",
 "height": 72.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "51",
 "last": "Miller",
 "name": "Ventrell Miller",
@@ -21621,7 +21632,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4360499.png",
 "height": 74.0,
 "injuries": [
-"Out"
+"Injured Reserve"
 ],
 "jersey": "65",
 "last": "Linderbaum",
@@ -23720,7 +23731,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4362619.png",
 "height": 71.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "24",
 "last": "Rodriguez Jr.",
 "name": "Chris Rodriguez Jr.",
@@ -29515,7 +29528,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429086.png",
 "height": 76.0,
 "injuries": [
-"Questionable"
+"Injured Reserve"
 ],
 "jersey": "87",
 "last": "Mayer",
@@ -29760,7 +29773,9 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429168.png",
 "height": 74.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "6",
 "last": "Johnson",
 "name": "Antonio Johnson",
@@ -32054,7 +32069,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4431463.png",
 "height": 78.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "64",
 "last": "Milum",
 "name": "Wyatt Milum",
