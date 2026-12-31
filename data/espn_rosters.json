@@ -216,6 +216,9 @@
 "2576492": [
 "CHI"
 ],
+"2576702": [
+"CIN"
+],
 "2576736": [
 "WAS"
 ],
@@ -605,6 +608,9 @@
 ],
 "3116165": [
 "TB"
+],
+"3116175": [
+"BAL"
 ],
 "3116177": [
 "NYJ"
@@ -2406,9 +2412,6 @@
 "4360499": [
 "LV"
 ],
-"4360502": [
-"JAX"
-],
 "4360516": [
 "NYG"
 ],
@@ -3167,6 +3170,9 @@
 ],
 "4426448": [
 "JAX"
+],
+"4426457": [
+"CIN"
 ],
 "4426473": [
 "IND"
@@ -4482,6 +4488,9 @@
 "4594321": [
 "BUF"
 ],
+"4594749": [
+"DAL"
+],
 "4595342": [
 "LAC"
 ],
@@ -4893,6 +4902,9 @@
 "4685369": [
 "SF"
 ],
+"4685381": [
+"PHI"
+],
 "4685382": [
 "LAC"
 ],
@@ -5126,6 +5138,9 @@
 ],
 "4689333": [
 "DET"
+],
+"4689364": [
+"DAL"
 ],
 "4689651": [
 "PHI"
@@ -5741,6 +5756,9 @@
 ],
 "4877034": [
 "TEN"
+],
+"4877203": [
+"BAL"
 ],
 "4877357": [
 "LA"
@@ -9621,9 +9639,7 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3110565.png",
 "height": 71.0,
-"injuries": [
-"Questionable"
-],
+"injuries": [],
 "jersey": "5",
 "last": "Williams",
 "name": "Quincy Williams",
@@ -10097,7 +10113,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3116729.png",
 "height": 75.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "67",
 "last": "Bradbury",
 "name": "Garrett Bradbury",
@@ -12595,7 +12613,9 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3916577.png",
 "height": 69.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "21",
 "last": "Lewis",
 "name": "Cam Lewis",
@@ -18270,7 +18290,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4241597.png",
 "height": 72.0,
 "injuries": [
-"Questionable"
+"Out"
 ],
 "jersey": "0",
 "last": "Henley",
@@ -18499,9 +18519,7 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4242000.png",
 "height": 77.0,
-"injuries": [
-"Questionable"
-],
+"injuries": [],
 "jersey": "71",
 "last": "Myers",
 "name": "Josh Myers",
@@ -19237,9 +19255,7 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4243253.png",
 "height": 72.0,
-"injuries": [
-"Questionable"
-],
+"injuries": [],
 "jersey": "1",
 "last": "Johnson",
 "name": "Jaylon Johnson",
@@ -21841,7 +21857,9 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4360677.png",
 "height": 71.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "29",
 "last": "Blackmon",
 "name": "Mekhi Blackmon",
@@ -25218,7 +25236,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4372096.png",
 "height": 77.0,
 "injuries": [
-"Out"
+"Injured Reserve"
 ],
 "jersey": "86",
 "last": "Schoonmaker",
@@ -27080,7 +27098,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4426485.png",
 "height": 74.0,
 "injuries": [
-"Out"
+"Injured Reserve"
 ],
 "jersey": "18",
 "last": "Mingo",
@@ -33979,9 +33997,7 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4566154.png",
 "height": 76.0,
-"injuries": [
-"Questionable"
-],
+"injuries": [],
 "jersey": "91",
 "last": "Tuimoloau",
 "name": "Jaylahn Tuimoloau",
@@ -36550,7 +36566,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4591008.png",
 "height": 75.0,
 "injuries": [
-"Questionable"
+"Out"
 ],
 "jersey": "55",
 "last": "Norman-Lott",
@@ -37926,7 +37942,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4612387.png",
 "height": 76.0,
 "injuries": [
-"Questionable"
+"Out"
 ],
 "jersey": "91",
 "last": "Anudike-Uzomah",
@@ -38530,7 +38546,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4683062.png",
 "height": 71.0,
 "injuries": [
-"Questionable"
+"Out"
 ],
 "jersey": "1",
 "last": "Worthy",
@@ -43458,7 +43474,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4710706.png",
 "height": 71.0,
 "injuries": [
-"Questionable"
+"Out"
 ],
 "jersey": "22",
 "last": "Canady",
@@ -44227,7 +44243,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4832800.png",
 "height": 76.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "12",
 "last": "Boston",
 "name": "Denzel Boston",
@@ -47435,7 +47453,9 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5081927.png",
 "height": 74.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "51",
 "last": "Thomas",
 "name": "R Mason Thomas",
@@ -48272,7 +48292,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5095865.png",
 "height": 73.0,
 "injuries": [
-"Out"
+"Injured Reserve"
 ],
 "jersey": "28",
 "last": "Revel Jr.",
