@@ -183,9 +183,6 @@
 "2566045": [
 "IND"
 ],
-"2573079": [
-"MIN"
-],
 "2573401": [
 "LA"
 ],
@@ -2246,6 +2243,9 @@
 ],
 "4258206": [
 "GB"
+],
+"4258485": [
+"LA"
 ],
 "4258595": [
 "CHI"
@@ -5942,9 +5942,6 @@
 ],
 "5081392": [
 "WAS"
-],
-"5081394": [
-"ATL"
 ],
 "5081397": [
 "CLE"
@@ -11353,7 +11350,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3139368.png",
 "height": 72.0,
 "injuries": [
-"Questionable"
+"Injured Reserve"
 ],
 "jersey": "29",
 "last": "Epps",
@@ -21575,7 +21572,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4360378.png",
 "height": 72.0,
 "injuries": [
-"Questionable"
+"Out"
 ],
 "jersey": "20",
 "last": "Martin",
@@ -21676,7 +21673,9 @@
 "group": "practiceSquad",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4360438.png",
 "height": 72.0,
-"injuries": [],
+"injuries": [
+"Out"
+],
 "jersey": null,
 "last": "Aiyuk",
 "name": "Brandon Aiyuk",
@@ -24199,7 +24198,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4363097.png",
 "height": 72.0,
 "injuries": [
-"Questionable"
+"Out"
 ],
 "jersey": "35",
 "last": "Butler",
@@ -27528,7 +27527,9 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4426883.png",
 "height": 74.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "90",
 "last": "Carter",
 "name": "DeWayne Carter",
@@ -29422,9 +29423,7 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429018.png",
 "height": 72.0,
-"injuries": [
-"Questionable"
-],
+"injuries": [],
 "jersey": "27",
 "last": "Mickens",
 "name": "RJ Mickens",
@@ -29588,7 +29587,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429059.png",
 "height": 70.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "4",
 "last": "Marks",
 "name": "Woody Marks",
@@ -34241,7 +34242,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4567156.png",
 "height": 74.0,
 "injuries": [
-"Questionable"
+"Out"
 ],
 "jersey": "13",
 "last": "Burks",
