@@ -392,10 +392,10 @@
      "learned": true,
      "weights": {
       "snaps": 0.187,
-      "snaps_pg": 0.313,
-      "snap_share": 0.31,
+      "snaps_pg": 0.314,
+      "snap_share": 0.309,
       "penalties": 0.05,
-      "penalty_yds": 0.141
+      "penalty_yds": 0.14
      }
     },
     "returns": {
@@ -520,7 +520,7 @@
      "r2": 0.2,
      "learned": true,
      "weights": {
-      "snaps": 0.197,
+      "snaps": 0.198,
       "snaps_pg": 0.322,
       "snap_share": 0.308,
       "penalties": 0.05,
@@ -602,12 +602,12 @@
    }
   },
   "DL": {
-   "r2": 0.5,
+   "r2": 0.51,
    "players": 313,
    "topStats": [
     [
      "Playing Time: Snap share",
-     2.09
+     2.11
     ],
     [
      "Pass Rush: QB hits",
@@ -615,7 +615,7 @@
     ],
     [
      "Playing Time: Defensive snaps per game",
-     0.79
+     0.78
     ],
     [
      "Tackling: Solo tackles",
