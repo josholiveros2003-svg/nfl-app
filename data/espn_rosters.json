@@ -19817,7 +19817,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4247726.png",
 "height": 73.0,
 "injuries": [
-"Questionable"
+"Out"
 ],
 "jersey": "6",
 "last": "Cook",
@@ -33566,7 +33566,9 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4433904.png",
 "height": 74.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "56",
 "last": "Rucker",
 "name": "Kaimon Rucker",
@@ -37232,7 +37234,9 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4601278.png",
 "height": 73.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "2",
 "last": "Wiggins",
 "name": "Nate Wiggins",
