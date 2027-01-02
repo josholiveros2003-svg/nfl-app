@@ -4641,9 +4641,6 @@
 "4609048": [
 "DAL"
 ],
-"4609203": [
-"SEA"
-],
 "4610705": [
 "KC"
 ],
@@ -7056,7 +7053,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/16802.png",
 "height": 75.0,
 "injuries": [
-"Questionable"
+"Out"
 ],
 "jersey": "0",
 "last": "Lawrence",
@@ -9521,9 +9518,7 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3057524.png",
 "height": 72.0,
-"injuries": [
-"Questionable"
-],
+"injuries": [],
 "jersey": "33",
 "last": "Neal",
 "name": "Siran Neal",
@@ -10373,9 +10368,7 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3121415.png",
 "height": 73.0,
-"injuries": [
-"Questionable"
-],
+"injuries": [],
 "jersey": "24",
 "last": "Hooker",
 "name": "Malik Hooker",
@@ -11097,9 +11090,7 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3129308.png",
 "height": 77.0,
-"injuries": [
-"Questionable"
-],
+"injuries": [],
 "jersey": "53",
 "last": "Nelson",
 "name": "Quenton Nelson",
@@ -12641,7 +12632,9 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3916903.png",
 "height": 72.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "57",
 "last": "Greenlaw",
 "name": "Dre Greenlaw",
@@ -16037,9 +16030,7 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4040982.png",
 "height": 75.0,
-"injuries": [
-"Questionable"
-],
+"injuries": [],
 "jersey": "92",
 "last": "Williams",
 "name": "Quinnen Williams",
@@ -17343,9 +17334,7 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4240542.png",
 "height": 72.0,
-"injuries": [
-"Questionable"
-],
+"injuries": [],
 "jersey": "22",
 "last": "Hobbs",
 "name": "Nate Hobbs",
@@ -18883,9 +18872,7 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4242488.png",
 "height": 70.0,
-"injuries": [
-"Questionable"
-],
+"injuries": [],
 "jersey": "2",
 "last": "Lenoir",
 "name": "Deommodore Lenoir",
@@ -19689,9 +19676,7 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4245171.png",
 "height": 78.0,
-"injuries": [
-"Questionable"
-],
+"injuries": [],
 "jersey": "72",
 "last": "Lucas",
 "name": "Abraham Lucas",
@@ -24470,7 +24455,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4367210.png",
 "height": 76.0,
 "injuries": [
-"Questionable"
+"Out"
 ],
 "jersey": "91",
 "last": "Ogbonnia",
@@ -25032,7 +25017,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4372020.png",
 "height": 71.0,
 "injuries": [
-"Questionable"
+"Out"
 ],
 "jersey": "29",
 "last": "Jobe",
@@ -26925,7 +26910,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4426411.png",
 "height": 77.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "75",
 "last": "Rhyan",
 "name": "Sean Rhyan",
@@ -27881,9 +27868,7 @@
 "group": "defense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4427325.png",
 "height": 72.0,
-"injuries": [
-"Questionable"
-],
+"injuries": [],
 "jersey": "0",
 "last": "Green",
 "name": "Renardo Green",
@@ -30371,9 +30356,7 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429676.png",
 "height": 69.0,
-"injuries": [
-"Questionable"
-],
+"injuries": [],
 "jersey": "32",
 "last": "Goodson",
 "name": "Tyler Goodson",
@@ -33311,7 +33294,9 @@
 "group": "offense",
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4432734.png",
 "height": 74.0,
-"injuries": [],
+"injuries": [
+"Questionable"
+],
 "jersey": "6",
 "last": "Milroe",
 "name": "Jalen Milroe",
@@ -40312,7 +40297,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685623.png",
 "height": 77.0,
 "injuries": [
-"Questionable"
+"Out"
 ],
 "jersey": "98",
 "last": "Williams",
@@ -48184,7 +48169,7 @@
 "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5092959.png",
 "height": 77.0,
 "injuries": [
-"Questionable"
+"Out"
 ],
 "jersey": "77",
 "last": "Puni",
